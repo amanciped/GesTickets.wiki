@@ -9,14 +9,7 @@ h2. Integrantes
 
 h2. Descripción del Proyecto
 
-Este proyecto tiene como objetivo principal [descripción general del proyecto]. Se enfoca en [detalles clave] y busca mejorar [objetivo o beneficio principal].  
-
-Las principales funcionalidades incluyen:  
-* Funcionalidad 1  
-* Funcionalidad 2  
-* Funcionalidad 3  
-
-El proyecto se desarrolla utilizando [tecnologías clave] y sigue buenas prácticas de seguridad y escalabilidad.
+Imagina un sistema que revoluciona la manera en que gestionas incidentes y solicitudes en tu equipo de TI. Con una aplicacion diseñada para agilizar la comunicación, minimizar los tiempos de respuesta, nuestro Gestor de Tickets de TI se convierte en el aliado esencial para la administración de servicios tecnológicos. realiza un seguimiento para que tu equipo pueda enfocarse en lo que realmente importa. Desde la asignación automática de tickets hasta reportes, descubre cómo nuestra solución transforma la gestión de soporte técnico a un nuevo nivel. 🚀
 
 
 
