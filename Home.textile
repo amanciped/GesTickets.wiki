@@ -1,5 +1,22 @@
-Proyecto Gesticket (app movil)
+h1. Proyecto Gesticket (app movil)
 
+h2. Integrantes
+
+|_. Nombre |_. Correo |_. Rol |
+| Alonso Mancipe | amanciped@ucentral.edu.co | Desarrollador |
+| David Madiedo | dmadiedo@ucentral.edu.co | Desarrollador |
+| Vinni | vinni9@gmail.com | Asesor |
+
+h2. Descripción del Proyecto
+
+Este proyecto tiene como objetivo principal [descripción general del proyecto]. Se enfoca en [detalles clave] y busca mejorar [objetivo o beneficio principal].  
+
+Las principales funcionalidades incluyen:  
+* Funcionalidad 1  
+* Funcionalidad 2  
+* Funcionalidad 3  
+
+El proyecto se desarrolla utilizando [tecnologías clave] y sigue buenas prácticas de seguridad y escalabilidad.
 
 
 
