@@ -24,7 +24,7 @@ Funcionales:
 
 * Creación, edición, asignación y cierre de tickets.
 * Configuración de niveles de prioridad y estado de los incidentes.
-* Envío de notificaciones automáticas a los usuarios y técnicos.
+* Envío de notificaciones a los usuarios y técnicos.
 * Generación de reportes con métricas clave de desempeño.
 
 No Funcionales:
