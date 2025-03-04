@@ -15,7 +15,7 @@ h3. Requisitos Funcionales
 
 h3. Requisitos No Funcionales
 
-|. Código |. Descripción |. Rol |. Usuario Funcional | 
+|. Código |. Descripción |. Rol |. Usuario Funcional |
 | RNF-01 | La aplicación es accesible desde dispositivos Android e iOS, adaptándose y funcionando óptimamente en ambos sistemas. | @AlonsoMancipe | Estudiante |
 | RNF-02 | La interfaz es intuitiva y facilita la navegación gracias a un diseño amigable. | @DavidMadiedo | Estudiante |
 | RNF-03 | La protección de los datos se garantiza mediante cifrado y autenticación de dos factores. | @AlonsoMancipe | Estudiante |
