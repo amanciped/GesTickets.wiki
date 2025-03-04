@@ -6,7 +6,7 @@ h3. Requisitos Funcionales
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
 | RF-01 | Los usuarios deben poder crear, editar y eliminar tickets de soporte. Cada ticket debe incluir título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo| Estudiante |
-| RF-02 | Los usuarios deben recibir notificaciones en tiempo real sobre actualizaciones de sus tickets. Las notificaciones deben incluir cambios de estado y nuevos comentarios. | @DavidMadiedo| Estudiante |
+| RF-02 | Los usuarios deben recibir notificaciones sobre actualizaciones de sus tickets. Las notificaciones deben incluir cambios de estado y nuevos comentarios. | @DavidMadiedo| Estudiante |
 | RF-03 | La aplicación debe permitir la asignación de tickets a técnicos específicos y el seguimiento de su progreso. | @AlonsoMancipe | Estudiante |
 | RF-04 | Se debe integrar un sistema de comentarios para que los usuarios y técnicos puedan comunicarse dentro de cada ticket. | @DavidMadiedo | Estudiante |
 | RF-05 | Los usuarios deben poder filtrar y buscar tickets por estado, prioridad, fecha de creación y técnico asignado. | @AlonsoMancipe | Estudiante |
