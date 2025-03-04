@@ -6,11 +6,11 @@ h3. Requisitos Funcionales
 
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RF-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo | Estudiante |
-| RF-02 | Los usuarios reciben alertas inmediatas cada vez que se actualiza el estado de su solicitud o se añaden nuevos comentarios. | @DavidMadiedo | Estudiante |
+| RF-02 | Los usuarios reciben alertas cada vez que se actualiza el estado de su solicitud o se añaden nuevos comentarios. | @DavidMadiedo | Estudiante |
 | RF-03 | La aplicación permite asignar solicitudes a técnicos específicos y hacer seguimiento de su progreso de forma automática. | @AlonsoMancipe | Estudiante |
 | RF-04 | Usuarios y técnicos pueden comunicarse dentro de cada solicitud mediante un sistema integrado de comentarios. | @DavidMadiedo | Estudiante |
 | RF-05 | Los usuarios pueden buscar y filtrar solicitudes por estado, prioridad, fecha de creación o técnico asignado gracias a filtros y herramientas de búsqueda intuitivos. | @AlonsoMancipe | Estudiante |
-| RF-06 | Los administradores pueden visualizar un panel de métricas que muestra estadísticas de solicitudes resueltas, tiempos de respuesta y carga de trabajo mediante gráficos e informes claros. | @DavidMadiedo | Estudiante |
+| RF-06 | Los administradores pueden visualizar un panel de métricas que muestra solicitudes resueltas e informes claros. | @DavidMadiedo | Estudiante |
 | RF-07 | El acceso a la aplicación está restringido a usuarios autorizados mediante un proceso de inicio de sesión seguro. | @AlonsoMancipe | Estudiante |
 
 h3. Requisitos No Funcionales
@@ -18,10 +18,10 @@ h3. Requisitos No Funcionales
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RNF-01 | La aplicación es accesible desde dispositivos Android e iOS, adaptándose y funcionando óptimamente en ambos sistemas. | @AlonsoMancipe | Estudiante |
 | RNF-02 | La interfaz es intuitiva y facilita la navegación gracias a un diseño amigable. | @DavidMadiedo | Estudiante |
-| RNF-03 | La protección de los datos se garantiza mediante cifrado y autenticación de dos factores. | @AlonsoMancipe | Estudiante |
+| RNF-03 | La protección de los datos se garantiza mediante autenticación. | @AlonsoMancipe | Estudiante |
 | RNF-04 | Las operaciones comunes se realizan en menos de 3 segundos, proporcionando una experiencia fluida. | @DavidMadiedo | Estudiante |
 | RNF-05 | La arquitectura de la aplicación es escalable, soportando el crecimiento en solicitudes y usuarios sin afectar el rendimiento. | @AlonsoMancipe | Estudiante |
-| RNF-06 | Se ofrece soporte técnico continuo y actualizaciones periódicas para corregir errores y añadir nuevas funciones. | @DavidMadiedo | Estudiante |
+| RNF-06 | Se ofrece soporte técnico continuo y actualizaciones para corregir errores y añadir nuevas funciones. | @DavidMadiedo | Estudiante |
 
 h3. Requisitos de Implementación
 
