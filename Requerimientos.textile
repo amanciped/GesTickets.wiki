@@ -4,7 +4,8 @@ La aplicación GesTickets está diseñada para optimizar la gestión de tickets 
 
 h3. Requisitos Funcionales
 
-|. Código |. Descripción |. Rol |. Usuario Funcional | | RF-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo | Estudiante |
+|. Código |. Descripción |. Rol |. Usuario Funcional |
+| RF-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo | Estudiante |
 
 | RF-02 | Los usuarios reciben alertas inmediatas cada vez que se actualiza el estado de su solicitud o se añaden nuevos comentarios. | @DavidMadiedo | Estudiante |
 
