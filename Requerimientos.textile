@@ -5,27 +5,27 @@ La aplicación *GesTickets* está diseñada para optimizar la gestión de ticket
 h3. Requisitos Funcionales
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RF-01 | Los usuarios deben poder crear, editar y eliminar tickets de soporte. Cada ticket debe incluir título, descripción, prioridad, estado y asignación a un técnico. | @AlonsoMancipe | Estudiante |
-| RF-02 | Los usuarios deben recibir notificaciones en tiempo real sobre actualizaciones de sus tickets. Las notificaciones deben incluir cambios de estado y nuevos comentarios. | @AlonsoMancipe | Estudiante |
+| RF-01 | Los usuarios deben poder crear, editar y eliminar tickets de soporte. Cada ticket debe incluir título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo| Estudiante |
+| RF-02 | Los usuarios deben recibir notificaciones en tiempo real sobre actualizaciones de sus tickets. Las notificaciones deben incluir cambios de estado y nuevos comentarios. | @DavidMadiedo| Estudiante |
 | RF-03 | La aplicación debe permitir la asignación de tickets a técnicos específicos y el seguimiento de su progreso. | @AlonsoMancipe | Estudiante |
-| RF-04 | Se debe integrar un sistema de comentarios para que los usuarios y técnicos puedan comunicarse dentro de cada ticket. | @AlonsoMancipe | Estudiante |
+| RF-04 | Se debe integrar un sistema de comentarios para que los usuarios y técnicos puedan comunicarse dentro de cada ticket. | @DavidMadiedo | Estudiante |
 | RF-05 | Los usuarios deben poder filtrar y buscar tickets por estado, prioridad, fecha de creación y técnico asignado. | @AlonsoMancipe | Estudiante |
-| RF-06 | Se debe implementar un tablero de métricas donde los administradores puedan visualizar estadísticas sobre los tickets resueltos, tiempos de respuesta y carga de trabajo del equipo. | @AlonsoMancipe | Estudiante |
+| RF-06 | Se debe implementar un tablero de métricas donde los administradores puedan visualizar estadísticas sobre los tickets resueltos, tiempos de respuesta y carga de trabajo del equipo. | @DavidMadiedo | Estudiante |
 | RF-07 | La aplicación debe contar con un sistema de autenticación seguro, permitiendo el acceso solo a usuarios registrados. | @AlonsoMancipe | Estudiante |
 
 h3. Requisitos No Funcionales
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
 | RNF-01 | La aplicación debe ser accesible desde dispositivos móviles con Android e iOS. | @AlonsoMancipe | Estudiante |
-| RNF-02 | La interfaz debe ser intuitiva y cumplir con principios de usabilidad para facilitar la navegación. | @AlonsoMancipe | Estudiante |
+| RNF-02 | La interfaz debe ser intuitiva y cumplir con principios de usabilidad para facilitar la navegación. | @DavidMadiedo | Estudiante |
 | RNF-03 | Los datos de los usuarios deben estar protegidos mediante cifrado y autenticación de dos factores. | @AlonsoMancipe | Estudiante |
-| RNF-04 | El tiempo de respuesta de la aplicación debe ser inferior a 3 segundos para las operaciones comunes. | @AlonsoMancipe | Estudiante |
+| RNF-04 | El tiempo de respuesta de la aplicación debe ser inferior a 3 segundos para las operaciones comunes. | @DavidMadiedo | Estudiante |
 | RNF-05 | La aplicación debe permitir la escalabilidad para soportar un crecimiento en la cantidad de tickets y usuarios. | @AlonsoMancipe | Estudiante |
-| RNF-06 | Se debe garantizar soporte técnico y actualizaciones periódicas para corregir errores y mejorar funcionalidades. | @AlonsoMancipe | Estudiante |
+| RNF-06 | Se debe garantizar soporte técnico y actualizaciones periódicas para corregir errores y mejorar funcionalidades. | @DavidMadiedo | Estudiante |
 
 h3. Requisitos de Implementación
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
 | RI-01 | La aplicación debe ser probada en distintos dispositivos y sistemas operativos para garantizar compatibilidad. | @AlonsoMancipe | Estudiante |
-| RI-02 | Se debe utilizar un sistema de control de versiones como Git para el desarrollo del proyecto. | @AlonsoMancipe | Estudiante |
+| RI-02 | Se debe utilizar un sistema de control de versiones como Git para el desarrollo del proyecto. | @DavidMadiedo | Estudiante |
 | RI-03 | Se debe capacitar a los usuarios en el uso de la aplicación para asegurar una adopción efectiva. | @AlonsoMancipe | Estudiante |
