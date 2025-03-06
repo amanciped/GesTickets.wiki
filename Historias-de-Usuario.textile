@@ -1,7 +1,7 @@
 # Historias de Usuario para FocusFlow
 
 | ID   | Título                       | Como    | Descripción                                                                                      |
-|------|------------------------------|---------|--------------------------------------------------------------------------------------------------|
+|
 | HU-01| Crear Una Tarea              | Usuario | Como usuario, necesito la capacidad de crear una tarea para registrar actividades a realizar y seguir su progreso. Debo ingresar un título, descripción, fecha y prioridad. |
 | HU-02| Editar Una Tarea             | Usuario | Como usuario, necesito la capacidad de editar una tarea existente para actualizar su información si cambian los detalles. Debo modificar el título, descripción, fecha y prioridad. Los cambios deben reflejarse en la interfaz. |
 | HU-03| Eliminar Una Tarea           | Usuario | Como usuario, necesito la capacidad de eliminar una tarea para deshacerme de las que ya no son necesarias. Debo seleccionar y eliminar una tarea, que debe ser removida tanto de la interfaz. |
