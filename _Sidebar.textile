@@ -1,0 +1,20 @@
+* Modelo Conceptual
+** Enunciado Del Proyecto
+** Modelo Conceptual
+** Cronograma
+
+* Análisis
+** Requerimientos
+** Historias de Usuario
+
+* Gestión de Proyectos
+** Backlog
+** Sprint1
+** Sprint2
+** Sprint3
+
+* Actualizaciones Diarias
+** Dailys
+** Diagrama De Despliegues
+** Diagrama De Componentes
+** Diagrama De Clase
