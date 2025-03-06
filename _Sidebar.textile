@@ -1,20 +1,7 @@
 * Modelo Conceptual
-** Enunciado Del Proyecto
-** Modelo Conceptual
-** Cronograma
+** "Enunciado Del Proyecto":https://github.com/amanciped/GesTickets/wiki
+** "Modelo Conceptual":https://github.com/amanciped/GesTickets/wiki/Modelo-conceptual
 
 * Análisis
-** Requerimientos
-** Historias de Usuario
-
-* Gestión de Proyectos
-** Backlog
-** Sprint1
-** Sprint2
-** Sprint3
-
-* Actualizaciones Diarias
-** Dailys
-** Diagrama De Despliegues
-** Diagrama De Componentes
-** Diagrama De Clase
+** "Requerimientos":https://github.com/amanciped/GesTickets/wiki/Requerimientos
+** "Historias de Usuario":https://github.com/amanciped/GesTickets/wiki/Historias-de-usuario
