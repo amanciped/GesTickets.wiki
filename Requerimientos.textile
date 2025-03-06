@@ -1,8 +1,8 @@
-h2. Requisitos de GesTickets
+h2. Requerimientos de GesTickets
 
-La aplicación GesTickets está diseñada para optimizar la gestión de tickets de soporte técnico en equipos de TI. A continuación se presentan los requisitos funcionales, no funcionales e implementación del sistema.
+La aplicación GesTickets está diseñada para optimizar la gestión de tickets de soporte técnico en equipos de TI. A continuación se presentan los requerimientos funcionales, no funcionales e implementación del sistema.
 
-h3. Requisitos Funcionales
+h3. Requerimientos Funcionales
 
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RF-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo | Estudiante |
@@ -13,7 +13,7 @@ h3. Requisitos Funcionales
 | RF-06 | Los administradores pueden visualizar un panel de métricas que muestra solicitudes resueltas e informes claros. | @DavidMadiedo | Estudiante |
 | RF-07 | El acceso a la aplicación está restringido a usuarios autorizados mediante un proceso de inicio de sesión seguro. | @AlonsoMancipe | Estudiante |
 
-h3. Requisitos No Funcionales
+h3. Requerimientos No Funcionales
 
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RNF-01 | La aplicación es accesible desde dispositivos Android e iOS, adaptándose y funcionando óptimamente en ambos sistemas. | @AlonsoMancipe | Estudiante |
@@ -23,7 +23,7 @@ h3. Requisitos No Funcionales
 | RNF-05 | La arquitectura de la aplicación es escalable, soportando el crecimiento en solicitudes y usuarios sin afectar el rendimiento. | @AlonsoMancipe | Estudiante |
 | RNF-06 | Se ofrece soporte técnico continuo y actualizaciones para corregir errores y añadir nuevas funciones. | @DavidMadiedo | Estudiante |
 
-h3. Requisitos de Implementación
+h3. Requerimientos de Implementación
 
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RI-01 | El equipo de desarrollo y calidad prueba la aplicación en distintos dispositivos y sistemas operativos para asegurar su compatibilidad. | @AlonsoMancipe | Estudiante |
