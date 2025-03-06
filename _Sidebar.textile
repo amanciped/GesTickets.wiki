@@ -1,5 +1,5 @@
 * Modelo Conceptual
-** "Enunciado Del Proyecto":https://github.com/amanciped/GesTickets/wiki
+** "Enunciado Del Proyecto":https://github.com/amanciped/GesTickets/wiki/Enunciado-del-proyecto
 ** "Modelo Conceptual":https://github.com/amanciped/GesTickets/wiki/Modelo-conceptual
 
 * Análisis
