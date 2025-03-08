@@ -1,4 +1,4 @@
-h2. HU-11 - Experiencia de usuario optimizada
+h2. HU-011 - Experiencia de usuario optimizada
 
 |_. Código | HU-11 |
 |_. Nombre | Experiencia de usuario optimizada |
