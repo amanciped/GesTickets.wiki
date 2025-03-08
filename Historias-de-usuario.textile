@@ -4,18 +4,16 @@ A continuación, se presentan las historias de usuario organizadas en función d
 
 |_. Código |_. Nombre |_. Descripción |_. Responsable |
 | HU-01 | Creación de solicitud | Como usuario, quiero registrar una solicitud de soporte indicando título, descripción, prioridad y estado, para reportar problemas de manera eficiente. | @AlonsoMancipe |
-| HU-02 | Modificación de solicitud | Como usuario, quiero editar los detalles de una solicitud en curso, para actualizar la información relevante antes de su resolución. | @AlonsoMancipe |
+| HU-02 | Modificación de solicitud | Como usuario, quiero añadir comentarios a solicitud en curso, para informar novedades relevantes antes de su resolución. | @AlonsoMancipe |
 | HU-03 | Eliminación de solicitud | Como usuario, quiero eliminar una solicitud de soporte antes de que sea atendida, para gestionar correctamente mis requerimientos. | @AlonsoMancipe |
-| HU-04 | Notificaciones de actualización | Como usuario, quiero recibir notificaciones en la aplicación cuando mi solicitud cambie de estado, para estar informado en todo momento. | @DavidMadiedo |
+| HU-04 | Notificaciones de actualización | Como usuario, quiero recibir notificaciones en la aplicación para tener conocimiento del estado de mi solicitud. | @DavidMadiedo |
 | HU-05 | Comunicación con el técnico | Como usuario, quiero enviar y recibir comentarios dentro de una solicitud, para mantener una comunicación efectiva con el técnico asignado. | @DavidMadiedo |
 | HU-06 | Búsqueda y filtrado de solicitudes | Como usuario, quiero buscar y filtrar solicitudes por estado, prioridad, fecha o técnico asignado, para gestionar mis solicitudes de manera eficiente. | @DavidMadiedo |
 | HU-07 | Asignación de solicitudes | Como administrador, quiero asignar solicitudes de soporte a técnicos específicos, para optimizar la gestión del equipo de soporte. | @AlonsoMancipe |
-| HU-08 | Seguimiento de métricas | Como administrador, quiero visualizar un panel con métricas e informes de solicitudes resueltas, para evaluar el rendimiento del soporte técnico. | @DavidMadiedo |
+| HU-08 | Seguimiento de métricas | Como administrador, quiero visualizar un panel con el listado de solicitudes resueltas, para evaluar el rendimiento del soporte técnico. | @DavidMadiedo |
 | HU-09 | Seguridad en el acceso | Como administrador, quiero garantizar que solo usuarios autorizados accedan a la aplicación, para proteger la información sensible del sistema. | @AlonsoMancipe |
 | HU-10 | Acceso móvil | Como usuario, quiero poder utilizar la aplicación en dispositivos móviles con Android e iOS, para acceder a las solicitudes desde cualquier lugar. | @DavidMadiedo |
 | HU-11 | Experiencia de usuario optimizada | Como usuario, quiero una interfaz intuitiva y fácil de usar, para navegar sin dificultades y completar tareas rápidamente. | @DavidMadiedo |
-| HU-12 | Seguridad de datos | Como usuario, quiero que mis datos estén protegidos mediante cifrado y autenticación segura, para evitar accesos no autorizados. | @AlonsoMancipe |
-| HU-13 | Escalabilidad del sistema | Como administrador, quiero que la aplicación soporte un crecimiento en usuarios y solicitudes sin afectar el rendimiento, para garantizar su funcionamiento óptimo. | @AlonsoMancipe |
-| HU-14 | Soporte técnico y actualizaciones | Como usuario, quiero que la aplicación reciba actualizaciones periódicas y soporte técnico, para solucionar errores y mejorar funcionalidades. | @DavidMadiedo |
+| HU-12 | Soporte técnico y actualizaciones | Como usuario, quiero que la aplicación reciba actualizaciones periódicas y soporte técnico, para solucionar errores y mejorar funcionalidades. | @DavidMadiedo |
 
 
