@@ -1,0 +1,21 @@
+h2. HU-06 - Búsqueda y filtrado de solicitudes
+
+|_. Código | HU-06 |
+|_. Nombre | Búsqueda y filtrado de solicitudes |
+|_. Descripción | Como usuario, quiero buscar y filtrar solicitudes por estado, prioridad, fecha o técnico asignado, para gestionar mis solicitudes de manera eficiente. |
+|_. Criterios de Aceptación | # El usuario puede filtrar solicitudes por estado (Pendiente, En proceso, Resuelta).  
+* Se pueden buscar solicitudes ingresando palabras clave.  
+* Los filtros pueden combinarse para mejorar la búsqueda. |
+|_. Mockups | "imagen" |
+|_. Autor| @DavidMadiedo |
+
+h3. Revision
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
