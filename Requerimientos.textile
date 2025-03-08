@@ -6,7 +6,7 @@ h3. Requerimientos Funcionales
 
 |. Código |. Descripción |. Rol |. Usuario Funcional |
 | RF-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad, estado y asignación a un técnico. | @DavidMadiedo | Estudiante |
-| RF-02 | Los usuarios reciben notificaciones automaticas para informarles sobre cambios relevantes en sus solicitudes donde cada vez que se actualiza el estado de su solicitud o se añaden nuevos comentarios. | @DavidMadiedo | Estudiante |
+| RF-02 | Los usuarios reciben notificaciones en la aplicación para informarles sobre cambios relevantes en sus solicitudes. | @DavidMadiedo | Estudiante |
 | RF-03 | La aplicación permite asignar solicitudes a técnicos específicos y hacer seguimiento de su progreso de forma automática. | @AlonsoMancipe | Estudiante |
 | RF-04 | Usuarios y técnicos pueden comunicarse dentro de cada solicitud mediante un sistema integrado de comentarios. | @DavidMadiedo | Estudiante |
 | RF-05 | Los usuarios pueden buscar y filtrar solicitudes por estado, prioridad, fecha de creación o técnico asignado gracias a filtros y herramientas de búsqueda intuitivos. | @AlonsoMancipe | Estudiante |
