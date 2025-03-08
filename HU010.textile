@@ -1,0 +1,21 @@
+h2. HU-10 - Acceso móvil
+
+|_. Código | HU-10 |
+|_. Nombre | Acceso móvil |
+|_. Descripción | Como usuario, quiero poder utilizar la aplicación en dispositivos móviles con Android e iOS, para acceder a las solicitudes desde cualquier lugar. |
+|_. Criterios de Aceptación | # La aplicación es compatible con dispositivos Android e iOS.  
+* Se optimiza la interfaz para pantallas móviles.  
+* Todas las funcionalidades de la versión web están disponibles en la app móvil. |
+|_. Mockups | "imagen" |
+|_. Autor| @DavidMadiedo |
+
+h3. Revisión
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
