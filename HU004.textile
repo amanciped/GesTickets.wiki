@@ -1,0 +1,21 @@
+h2. HU-04 - Notificaciones de actualización
+
+|_. Código | HU-04 |
+|_. Nombre | Notificaciones de actualización |
+|_. Descripción | Como usuario, quiero recibir notificaciones en la aplicación cuando mi solicitud cambie de estado, para estar informado en todo momento. |
+|_. Criterios de Aceptación | # El usuario recibe notificaciones cuando su solicitud cambia de estado.  
+* Las notificaciones pueden configurarse para ser enviadas por email o dentro de la aplicación.  
+* Se permite activar o desactivar las notificaciones en la configuración de usuario. |
+|_. Mockups | "imagen" |
+|_. Autor| @DavidMadiedo |
+
+h3. Revision
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
