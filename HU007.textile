@@ -1,0 +1,21 @@
+h2. HU-07 - Asignación de solicitudes
+
+|_. Código | HU-07 |
+|_. Nombre | Asignación de solicitudes |
+|_. Descripción | Como administrador, quiero asignar solicitudes de soporte a técnicos específicos, para optimizar la gestión del equipo de soporte. |
+|_. Criterios de Aceptación | # El administrador puede asignar solicitudes a técnicos disponibles.  
+* Los técnicos reciben notificaciones cuando se les asigna una solicitud.  
+* Se permite reasignar solicitudes si es necesario. |
+|_. Mockups | "imagen" |
+|_. Autor| @AlonsoMancipe |
+
+h3. Revision
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
