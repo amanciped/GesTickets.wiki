@@ -1,0 +1,21 @@
+h2. HU-12 - Seguridad de datos
+
+|_. Código | HU-12 |
+|_. Nombre | Seguridad de datos |
+|_. Descripción | Como usuario, quiero que mis datos estén protegidos mediante cifrado y autenticación segura, para evitar accesos no autorizados. |
+|_. Criterios de Aceptación | # Los datos sensibles se almacenan cifrados.  
+* Se implementa autenticación en dos pasos.  
+* Los accesos se registran en un log de auditoría. |
+|_. Mockups | "imagen" |
+|_. Autor| @AlonsoMancipe |
+
+h3. Revisión
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
