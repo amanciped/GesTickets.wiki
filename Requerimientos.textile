@@ -17,16 +17,16 @@ h2. 2. Requerimientos Funcionales del Administrador
 Estos requisitos detallan las funcionalidades exclusivas para los administradores del sistema.
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RFA-01 | La aplicación permite asignar solicitudes a técnicos específicos y hacer seguimiento de su progreso de forma automática. | @AlonsoMancipe | Administrador |
-| RFA-02 | Los administradores pueden visualizar solicitudes resueltas. | @DavidMadiedo | Administrador |
-| RFA-03 | El acceso a la aplicación está restringido a usuarios autorizados mediante un proceso de inicio de sesión seguro. | @AlonsoMancipe | Administrador |
+| RFA-01 | La aplicación permite asignar solicitudes a técnicos específicos y hacer seguimiento de su progreso de forma automática. | @AlonsoMancipe | Joseph |
+| RFA-02 | Los administradores pueden visualizar solicitudes resueltas. | @DavidMadiedo | Joseph |
+| RFA-03 | El acceso a la aplicación está restringido a usuarios autorizados mediante un proceso de inicio de sesión seguro. | @AlonsoMancipe | Joseph |
 
 h2. 3. Requerimientos No Funcionales
 
 Estos requisitos describen características que afectan la experiencia de usuario y el rendimiento del sistema.
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles con Android e iOS. | @AlonsoMancipe | Todos |
-| RNF-02 | La interfaz debe ser intuitiva y cumplir con principios de usabilidad para facilitar la navegación. | @AlonsoMancipe | Todos |
-| RNF-03 | El tiempo de respuesta de la aplicación debe ser inferior a 5 segundos para las operaciones comunes. | @AlonsoMancipe | Todos |
-| RNF-04 | Se debe garantizar soporte técnico y actualizaciones periódicas para corregir errores y mejorar funcionalidades. | @AlonsoMancipe | Todos |
+| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles con Android e iOS. | @AlonsoMancipe | Juan y Joseph |
+| RNF-02 | La interfaz debe ser intuitiva y cumplir con principios de usabilidad para facilitar la navegación. | @AlonsoMancipe | Juan y Joseph |
+| RNF-03 | El tiempo de respuesta de la aplicación debe ser inferior a 5 segundos para las operaciones comunes. | @AlonsoMancipe | Juan y Joseph |
+| RNF-04 | Se debe garantizar soporte técnico y actualizaciones periódicas para corregir errores y mejorar funcionalidades. | @AlonsoMancipe | Juan y Joseph |
