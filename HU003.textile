@@ -1,0 +1,21 @@
+h2. HU-03 - Eliminación de solicitud
+
+|_. Código | HU-03 |
+|_. Nombre | Eliminación de solicitud |
+|_. Descripción | Como usuario, quiero eliminar una solicitud de soporte antes de que sea atendida, para gestionar correctamente mis requerimientos. |
+|_. Criterios de Aceptación | # El usuario puede eliminar solicitudes en estado "Pendiente".  
+* Las solicitudes eliminadas no pueden recuperarse.  
+* Se solicita confirmación antes de eliminar una solicitud. |
+|_. Mockups | "imagen" |
+|_. Autor| @AlonsoMancipe |
+
+h3. Revision
+
+|_. Criterio | Comentario | Realizado por | Solucionado |
+|_. Completo | << Comentario>> | @usuario | <<Si/No>> |
+|_. Consistente | << Comentario>> | @usuario | <<Si/No>> |
+|_. Negociable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Valioso | << Comentario>> | @usuario | <<Si/No>> |
+|_. Estimable | << Comentario>> | @usuario | <<Si/No>> |
+|_. Pequeña | << Comentario>> | @usuario | <<Si/No>> |
+|_. Comprobable | << Comentario>> | @usuario | <<Si/No>> |
