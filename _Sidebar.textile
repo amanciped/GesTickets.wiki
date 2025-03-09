@@ -5,3 +5,4 @@
 * Análisis
 ** "Requerimientos":https://github.com/amanciped/GesTickets/wiki/Requerimientos
 ** "Historias de Usuario":https://github.com/amanciped/GesTickets/wiki/Historias-de-usuario
+** "Backlog":https://github.com/amanciped/GesTickets/wiki/Backlog
