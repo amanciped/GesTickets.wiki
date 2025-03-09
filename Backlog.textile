@@ -1,13 +1,13 @@
 |_. Código |_. Historia de Usuario                                |_. PHU* |_. Sprint 1 |_. Sprint 2 |_. Sprint 3 |_. Sprint 4 |_. Sprint 5 |_. Sprint 6 |
-| HU-01    | Creación de solicitud                                | M      | X          |            |            |            |            |            |
-| HU-02    | Modificación de solicitud (añadir comentarios)       | M      | X          |            |            |            |            |            |
-| HU-03    | Eliminación de solicitud                             | S      |            | X          |            |            |            |            |
-| HU-04    | Notificaciones de actualización                      | M      |            | x          |            |            |            |            |
-| HU-05    | Comunicación con el técnico                          | S      |            | X          |            |            |            |            |
-| HU-06    | Búsqueda y filtrado de solicitudes                   | M      |            |            | X          |            |            |            |
-| HU-07    | Asignación de solicitudes                            | M      |            |            | X          |            |            |            |
-| HU-08    | Seguimiento de métricas                              | M      |            |            |            | X          |            |            |
-| HU-09    | Seguridad en el acceso                               | L      | X          |            |            |            |            |            |
-| HU-10    | Acceso móvil                                         | L      |            |            |            | X          |            |            |
-| HU-11    | Experiencia de usuario optimizada                    | M      |            |            |            |            | X          |            |
-| HU-12    | Soporte técnico y actualizaciones                    | S      |            |            |            |            |            | X          |
+| "HU-01":https://github.com/amanciped/GesTickets/wiki/HU001    | Creación de solicitud                                | M      | X          |            |            |            |            |            |
+| "HU-02":https://github.com/amanciped/GesTickets/wiki/HU002    | Modificación de solicitud (añadir comentarios)       | M      | X          |            |            |            |            |            |
+| "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003    | Eliminación de solicitud                             | S      |            | X          |            |            |            |            |
+| "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004    | Notificaciones de actualización                      | M      |            | x          |            |            |            |            |
+| "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005    | Comunicación con el técnico                          | S      |            | X          |            |            |            |            |
+| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006    | Búsqueda y filtrado de solicitudes                   | M      |            |            | X          |            |            |            |
+| "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007    | Asignación de solicitudes                            | M      |            |            | X          |            |            |            |
+| "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008    | Seguimiento de métricas                              | M      |            |            |            | X          |            |            |
+| "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009    | Seguridad en el acceso                               | L      | X          |            |            |            |            |            |
+| "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010    | Acceso móvil                                         | L      |            |            |            | X          |            |            |
+| "HU-11":https://github.com/amanciped/GesTickets/wiki/HU011    | Experiencia de usuario optimizada                    | M      |            |            |            |            | X          |            |
+| "HU-12":https://github.com/amanciped/GesTickets/wiki/HU012    | Soporte técnico y actualizaciones                    | S      |            |            |            |            |            | X          |
