@@ -11,27 +11,3 @@
 | "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010    | Acceso móvil                                         | L      |            |            |            | X          |            |            |
 | "HU-11":https://github.com/amanciped/GesTickets/wiki/HU011    | Experiencia de usuario optimizada                    | M      |            |            |            |            | X          |            |
 | "HU-12":https://github.com/amanciped/GesTickets/wiki/HU012    | Soporte técnico y actualizaciones                    | S      |            |            |            |            |            | X          |
-
-h2. HU-01: Creación de Solicitud
-
-h2. HU-02: Modificación de Solicitud
-
-h2. HU-03: Eliminación de Solicitud
-
-h2. HU-04: Notificaciones de Actualización
-
-h2. HU-05: Comunicación con el Técnico
-
-h2. HU-06: Búsqueda y Filtrado de Solicitudes
-
-h2. HU-07: Asignación de Solicitudes
-
-h2. HU-08: Seguimiento de Métricas
-
-h2. HU-09: Seguridad en el Acceso
-
-h2. HU-10: Acceso Móvil
-
-h2. HU-11: Experiencia de Usuario Optimizada
-
-h2. HU-12: Soporte Técnico y Actualizaciones
