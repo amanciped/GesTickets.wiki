@@ -4,40 +4,43 @@ h3. Daily 1
 📅
 Fecha: 25-03-2025 ⏰
 Hora: 10:00 AM
-HU
-Desarrollador
-¿Qué hice?
-¿Qué hago?
-¿Qué voy a hacer?
-HU001
-Felipe Madiedo
-Configuré la autenticación de usuarios y validaciones.
-Implementar el sistema de notificaciones.
-Realizar pruebas de funcionalidad en las notificaciones.
 
-HU002
-Alonso Mancipe
-Desarrollé la interfaz de usuario para el registro de usuarios.
-Completar el diseño de la página principal.
-Revisar el flujo de navegación en la aplicación.
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Felipe Madiedo | Configuré la base de datos y las rutas para la creación de solicitudes. | Implementar la lógica para guardar solicitudes en la base de datos. | Realizar pruebas unitarias para asegurar el correcto funcionamiento. |
+| HU002 | Alonso Mancebo | Definí la estructura del modelo de datos para los comentarios. | Desarrollar la funcionalidad para añadir comentarios a las solicitudes. | Documentar el proceso de modificación de solicitudes en la wiki. |
 
 h3. Daily 2
 📅
-Fecha: 28-04-2025 ⏰
+Fecha: 28-03-2025 ⏰
 Hora: 10:00 AM
-HU
-Desarrollador
-¿Qué hice?
-¿Qué hago?
-¿Qué voy a hacer?
-HU001
-Felipe Madiedo
-Finalicé las pruebas de la API de autenticación.
-Integrar la API de autenticación con el frontend.
-Documentar el proceso de autenticación en la wiki.
 
-HU002
-Alonso Mancipe
-Implementé la funcionalidad de búsqueda de películas.
-Optimizar el rendimiento de la búsqueda.
-Preparar un demo para la próxima reunión de equipo.
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Felipe Madiedo | Finalicé la implementación de la creación de solicitudes. | Integrar la API para manejar las solicitudes. | Ajustar validaciones para asegurar datos correctos. |
+| HU002 | Alonso Mancebo | Implementé la funcionalidad básica para añadir comentarios. | Probar la integración de comentarios con las solicitudes. | Mejorar la interfaz para mostrar comentarios en tiempo real. |
+
+h3. Daily 3
+📅
+Fecha: 01-04-2025 ⏰
+Hora: 10:00 AM
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Felipe Madiedo | Realicé pruebas de la API de creación de solicitudes. | Ajustar según los resultados de las pruebas. | Preparar un informe sobre el estado de la funcionalidad. |
+| HU002 | Alonso Mancebo | Validé el correcto funcionamiento de la adición de comentarios. | Refinar la lógica para evitar duplicados. | Documentar los cambios realizados en la funcionalidad. |
+
+h3. Daily 4
+📅
+Fecha: 04-04-2025 ⏰
+Hora: 10:00 AM
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Felipe Madiedo | Ajusté la API para manejar errores durante la creación de solicitudes. | Probar la API con diferentes escenarios de error. | Documentar el manejo de errores en la wiki. |
+| HU002 | Alonso Mancebo | Mejoré la lógica de comentarios para que sean visibles inmediatamente. | Finalizar la integración con el frontend. | Preparar una demo de la funcionalidad para el equipo. |
+
+h3. Daily 5
+📅
+Fecha: 08-04-2025 ⏰
+Hora: 10:00 AM
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Felipe Madiedo | Completar la implementación de la API para solicitudes. | Revisar las pruebas de integración. | Preparar para la próxima reunión de avance del proyecto. |
+| HU002 | Alonso Mancebo | Terminé la funcionalidad de comentarios y la documenté. | Iniciar pruebas de usuario para recibir feedback. | Planificar mejoras basadas en el feedback recibido. |
