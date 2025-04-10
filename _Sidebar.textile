@@ -7,5 +7,5 @@
 ** "Historias de Usuario":https://github.com/amanciped/GesTickets/wiki/Historias-de-usuario
 ** "Backlog":https://github.com/amanciped/GesTickets/wiki/Backlog
 
-* Daily Scrum
-** "Daily's":https://github.com/amanciped/GesTickets/wiki/Requerimientos
+* Daily Sprint
+** "Daily's":https://github.com/amanciped/GesTickets/wiki/Daily
