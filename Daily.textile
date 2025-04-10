@@ -3,8 +3,8 @@ h2. Daily Scrum
 h3. Daily 1
 📅 Fecha: 25-03-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ Felipe Madiedo
-- ✅ Alonso Mancipe
+- ✅ `_Felipe Madiedo - Desarrollador_`
+- ✅ `_Alonso Mancipe - Desarrollador_`
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Configuré la base de datos y las rutas para la creación de solicitudes. | Implementar la lógica para guardar solicitudes en la base de datos. | Realizar pruebas unitarias para asegurar el correcto funcionamiento. |
@@ -15,8 +15,8 @@ h3. Daily 1
 h3. Daily 2
 📅 Fecha: 28-03-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ Felipe Madiedo
-- ✅ Alonso Mancipe
+- ✅ `_Felipe Madiedo - Desarrollador_`
+- ✅ `_Alonso Mancipe - Desarrollador_`
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Finalicé la implementación de la creación de solicitudes. | Integrar la API para manejar las solicitudes. | Ajustar validaciones para asegurar datos correctos. |
@@ -27,8 +27,8 @@ h3. Daily 2
 h3. Daily 3
 📅 Fecha: 01-04-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ Felipe Madiedo
-- ✅ Alonso Mancipe
+- ✅ `_Felipe Madiedo - Desarrollador_`
+- ✅ `_Alonso Mancipe - Desarrollador_`
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Realicé pruebas de la API de creación de solicitudes. | Ajustar según los resultados de las pruebas. | Preparar un informe sobre el estado de la funcionalidad. |
@@ -39,8 +39,8 @@ h3. Daily 3
 h3. Daily 4
 📅 Fecha: 04-04-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ Felipe Madiedo
-- ✅ Alonso Mancipe
+- ✅ `_Felipe Madiedo - Desarrollador_`
+- ✅ `_Alonso Mancipe - Desarrollador_`
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Ajusté la API para manejar errores durante la creación de solicitudes. | Probar la API con diferentes escenarios de error. | Documentar el manejo de errores en la wiki. |
@@ -51,8 +51,8 @@ h3. Daily 4
 h3. Daily 5
 📅 Fecha: 08-04-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ Felipe Madiedo
-- ✅ Alonso Mancipe
+- ✅ `_Felipe Madiedo - Desarrollador_`
+- ✅ `_Alonso Mancipe - Desarrollador_`
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Completar la implementación de la API para solicitudes. | Revisar las pruebas de integración. | Preparar para la próxima reunión de avance del proyecto. |
