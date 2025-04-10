@@ -3,8 +3,8 @@ h2. Daily Scrum
 h3. Daily 1
 📅 Fecha: 25-03-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
-- ✅ `_Felipe Madiedo - Desarrollador_`
-- ✅ `_Alonso Mancipe - Desarrollador_`
+- ✅ _'Felipe Madiedo - Desarrollador'_
+- ✅ Alonso Mancipe - Desarrollador
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Felipe Madiedo | Configuré la base de datos y las rutas para la creación de solicitudes. | Implementar la lógica para guardar solicitudes en la base de datos. | Realizar pruebas unitarias para asegurar el correcto funcionamiento. |
