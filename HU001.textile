@@ -8,7 +8,7 @@ h2. HU-01 - Creación de solicitud
 * El usuario puede establecer el estado inicial de la solicitud.  
 * La solicitud se almacena correctamente en el sistema. |
 |_. Mockups | "imagen" |
-|_. Autor| @AlonsoMancipe |
+|_. Autor| @David Madiedo|
 
 h3. Revision
 
