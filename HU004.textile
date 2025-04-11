@@ -1,6 +1,6 @@
-h2. HU-03 - Eliminación de solicitud
+h2. HU-04 - Eliminación de solicitud
 
-|_. Código | HU-03 |
+|_. Código | HU-04 |
 |_. Nombre | Eliminación de solicitud |
 |_. Descripción | Como usuario, quiero eliminar una solicitud de soporte antes de que sea atendida, para gestionar correctamente mis requerimientos. |
 |_. Criterios de Aceptación | # El usuario puede eliminar solicitudes en estado "Pendiente".  
