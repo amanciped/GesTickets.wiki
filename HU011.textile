@@ -1,6 +1,6 @@
-h2. HU-10 - Acceso móvil
+h2. HU-11 - Acceso móvil
 
-|_. Código | HU-10 |
+|_. Código | HU-11 |
 |_. Nombre | Acceso móvil |
 |_. Descripción | Como usuario, quiero poder utilizar la aplicación en dispositivos móviles con Android e iOS, para acceder a las solicitudes desde cualquier lugar. |
 |_. Criterios de Aceptación | # La aplicación es compatible con dispositivos Android e iOS.  
