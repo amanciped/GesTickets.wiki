@@ -4,8 +4,7 @@ h2. HU-01 - Creación de solicitud
 |_. Nombre | Creación de solicitud |
 |_. Descripción | Como usuario, quiero registrar una solicitud de soporte indicando título, descripción y categoria, para reportar problemas de manera eficiente. |
 |_. Criterios de Aceptación | # El usuario puede ingresar un título y una descripción de la solicitud.  
-* El usuario puede seleccionar la prioridad (Baja, Media, Alta).  
-* El usuario puede establecer el estado inicial de la solicitud.  
+* El usuario puede seleccionar la categoria (hardware, software).  
 * La solicitud se almacena correctamente en el sistema. |
 |_. Mockups | "imagen" |
 |_. Autor| @David Madiedo|
