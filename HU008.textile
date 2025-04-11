@@ -1,6 +1,6 @@
-h2. HU-07 - Asignación de solicitudes
+h2. HU-08 - Asignación de solicitudes
 
-|_. Código | HU-07 |
+|_. Código | HU-08 |
 |_. Nombre | Asignación de solicitudes |
 |_. Descripción | Como administrador, quiero asignar solicitudes de soporte a técnicos específicos, para optimizar la gestión del equipo de soporte. |
 |_. Criterios de Aceptación | # El administrador puede asignar solicitudes a técnicos disponibles.  
