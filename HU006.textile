@@ -1,6 +1,6 @@
-h2. HU-05 - Comunicación con el técnico
+h2. HU-06 - Comunicación con el técnico
 
-|_. Código | HU-05 |
+|_. Código | HU-06 |
 |_. Nombre | Comunicación con el técnico |
 |_. Descripción | Como usuario, quiero enviar y recibir comentarios dentro de una solicitud, para mantener una comunicación efectiva con el técnico asignado. |
 |_. Criterios de Aceptación | # El usuario puede enviar comentarios en una solicitud abierta.  
