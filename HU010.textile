@@ -1,6 +1,6 @@
-h2. HU-09 - Seguridad en el acceso
+h2. HU-10 - Seguridad en el acceso
 
-|_. Código | HU-09 |
+|_. Código | HU-10 |
 |_. Nombre | Seguridad en el acceso |
 |_. Descripción | Como administrador, quiero garantizar que solo usuarios autorizados accedan a la aplicación, para proteger la información sensible del sistema. |
 |_. Criterios de Aceptación | # El sistema implementa autenticación segura con usuario y contraseña.  
