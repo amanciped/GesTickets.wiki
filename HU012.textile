@@ -1,6 +1,6 @@
 h2. HU-011 - Experiencia de usuario optimizada
 
-|_. Código | HU-11 |
+|_. Código | HU-12 |
 |_. Nombre | Experiencia de usuario optimizada |
 |_. Descripción | Como usuario, quiero una interfaz intuitiva y fácil de usar, para navegar sin dificultades y completar tareas rápidamente. |
 |_. Criterios de Aceptación | # La interfaz sigue principios de diseño UX/UI.  
