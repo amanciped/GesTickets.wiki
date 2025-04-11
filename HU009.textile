@@ -1,6 +1,6 @@
-h2. HU-08 - Seguimiento de métricas
+h2. HU-09 - Seguimiento de métricas
 
-|_. Código | HU-08 |
+|_. Código | HU-09 |
 |_. Nombre | Seguimiento de métricas |
 |_. Descripción | Como administrador, quiero visualizar un panel con métricas e informes de solicitudes resueltas, para evaluar el rendimiento del soporte técnico. |
 |_. Criterios de Aceptación | # Se genera un informe con solicitudes resueltas, en proceso y pendientes.  
