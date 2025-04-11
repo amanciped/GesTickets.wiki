@@ -3,7 +3,7 @@ h2. HU-03 - Modificación de solicitud
 |_. Código | HU-03 |
 |_. Nombre | Modificación de solicitud |
 |_. Descripción | Como usuario, quiero editar los detalles de una solicitud en curso, para actualizar la información relevante antes de su resolución. |
-|_. Criterios de Aceptación | # El usuario puede modificar el título, descripción y prioridad de una solicitud.  
+|_. Criterios de Aceptación | # El usuario puede modificar el título, descripción y categoria de una solicitud.  
 * El usuario solo puede modificar solicitudes que no hayan sido cerradas.  
 * Los cambios quedan guardados en el sistema y registrados en el historial. |
 |_. Mockups | "imagen" |
