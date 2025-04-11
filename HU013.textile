@@ -1,6 +1,6 @@
-h2. HU-12 - Seguridad de datos
+h2. HU-13 - Seguridad de datos
 
-|_. Código | HU-12 |
+|_. Código | HU-13 |
 |_. Nombre | Seguridad de datos |
 |_. Descripción | Como usuario, quiero que mis datos estén protegidos mediante cifrado y autenticación segura, para evitar accesos no autorizados. |
 |_. Criterios de Aceptación | # Los datos sensibles se almacenan cifrados.  
