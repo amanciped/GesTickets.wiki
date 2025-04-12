@@ -5,11 +5,11 @@ h3. Daily 1
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para crear solicitudes. | Desarrollar el formulario y lógica de creación de tickets. | Finalizar HU001 y subir los cambios a la rama correspondiente. |
-| HU002 | David Mancipe | Comencé la implementación para listar solicitudes de los usuarios. | Establecer consultas y controladores para la vista de lista. | Validar y probar la funcionalidad para subirla a GitHub. |
+| HU002 | David Madiedo | Comencé la implementación para listar solicitudes de los usuarios. | Establecer consultas y controladores para la vista de lista. | Validar y probar la funcionalidad para subirla a GitHub. |
 
 ---
 
@@ -18,11 +18,11 @@ h3. Daily 2
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Alonso Mancipe | Avancé en la validación de los campos del formulario de creación. | Pruebas de creación de tickets y revisión de errores. | Documentar HU001 y crear Pull Request hacia develop. |
-| HU002 | David Mancipe | Terminé la integración de la lógica para listar tickets. | Ejecutar pruebas con diferentes datos de usuarios. | Subir la rama hu002 con la funcionalidad completa. |
+| HU002 | David Madiedo | Terminé la integración de la lógica para listar tickets. | Ejecutar pruebas con diferentes datos de usuarios. | Subir la rama hu002 con la funcionalidad completa. |
 
 ---
 
@@ -31,11 +31,11 @@ h3. Daily 3
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Alonso Mancipe | Completé la funcionalidad de creación de tickets y validaciones. | Revisión de código y pruebas de integración. | Hacer merge de HU001 a develop y cerrar la historia. |
-| HU002 | David Mancipe | Validé la funcionalidad de listar solicitudes. | Coordinación de pruebas de HU002 con Alonso. | Cerrar la historia y planear siguiente tarea. |
+| HU002 | David Madiedo | Validé la funcionalidad de listar solicitudes. | Coordinación de pruebas de HU002 con Alonso. | Cerrar la historia y planear siguiente tarea. |
 
 ---
 
@@ -44,11 +44,11 @@ h3. Daily 4
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU003 | Alonso Mancipe | Empecé el desarrollo de la funcionalidad para modificar solicitudes. | Crear lógica de edición y pruebas básicas. | Finalizar HU003 y preparar integración. |
-| HU003 | David Mancipe | Me integré a HU003 para manejar la lógica en backend. | Apoyar en validaciones y pruebas en conjunto. | Documentar comportamiento final y estado de edición. |
+| HU003 | David Madiedo | Me integré a HU003 para manejar la lógica en backend. | Apoyar en validaciones y pruebas en conjunto. | Documentar comportamiento final y estado de edición. |
 
 ---
 
@@ -57,11 +57,11 @@ h3. Daily 5
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU003 | Alonso Mancipe | Finalicé lógica de modificación en el frontend. | Probar flujos con David y corregir errores. | Hacer push de hu003 y solicitar revisión. |
-| HU003 | David Mancipe | Finalicé la lógica de actualización en backend. | Validación de la persistencia de datos modificados. | Verificar resultados y generar documentación técnica. |
+| HU003 | David Madiedo | Finalicé la lógica de actualización en backend. | Validación de la persistencia de datos modificados. | Verificar resultados y generar documentación técnica. |
 
 ---
 
@@ -70,8 +70,8 @@ h3. Daily 6
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU004 | David Mancipe | Inicié implementación para eliminar solicitudes. | Establecer reglas de seguridad y validación para la eliminación. | Finalizar lógica de eliminación y hacer commit a hu004. |
+| HU004 | David Madiedo | Inicié implementación para eliminar solicitudes. | Establecer reglas de seguridad y validación para la eliminación. | Finalizar lógica de eliminación y hacer commit a hu004. |
 | HU004 | Alonso Mancipe | Revisión de diseño para la vista de eliminación de tickets. | Apoyo en pruebas cruzadas para asegurar funcionamiento correcto. | Participar en la revisión final de HU004 y documentación. |
