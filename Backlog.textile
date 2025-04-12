@@ -16,6 +16,7 @@
 ---
 
 h2. sprint backlog 1
+
 |_. Código |_. Historia de Usuario |_. PHU* |_. Responsable |
 | HU001 | Creación de solicitud  | 18 horas | @Alonso_Mancipe |
 | HU002 | Listar solicitudes  | 18 horas | @David_Madiedo |
