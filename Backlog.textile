@@ -12,3 +12,14 @@
 | "HU-11":https://github.com/amanciped/GesTickets/wiki/HU011    | Acceso móvil                                         | M      |            |            |            |            | X          |            |
 | "HU-12":https://github.com/amanciped/GesTickets/wiki/HU012    | Experiencia de usuario optimizada                    | S      |            |            |            |            |            | X          |
 | "HU-13":https://github.com/amanciped/GesTickets/wiki/HU013    | Soporte técnico y actualizaciones                    | S      |            |            |            |            |            | X          |
+
+---
+
+h2. sprint backlog 1
+|_. Código |_. Historia de Usuario |_. PHU* |_. Responsable |
+|_. HU001 |_.  Creación de solicitud  |_. 18 horas |_. @Alonso_Mancipe |
+|_. HU002 |_.  Listar solicitudes  |_. 18 horas |_. @David_Madiedo |
+|_. HU003 |_.  Modificación de solicitud  |_. 18 horas |_. @Alonso_Mancipe |
+|_. HU004 |_.  Eliminacion de solicitud |_. 18 horas |_. @David_Madiedo |
+
+---
