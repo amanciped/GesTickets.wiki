@@ -47,8 +47,8 @@ h3. Daily 4
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU003 | Alonso Mancipe | Empecé el desarrollo de la funcionalidad para modificar solicitudes. | Crear lógica de edición y pruebas básicas. | Finalizar HU003 y preparar integración. |
-| HU003 | David Madiedo | Me integré a HU003 para manejar la lógica en backend. | Apoyar en validaciones y pruebas en conjunto. | Documentar comportamiento final y estado de edición. |
+| HU003 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para modificar solicitudes. | Crear lógica de edición y validaciones en el frontend. | Finalizar HU003 y subir cambios a la rama correspondiente. |
+| HU004 | David Madiedo | Configuré el entorno para la funcionalidad de eliminación de solicitudes. | Desarrollar lógica de backend para eliminar registros. | Probar funcionamiento y asegurar integridad de datos eliminados. |
 
 ---
 
@@ -60,8 +60,8 @@ h3. Daily 5
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU003 | Alonso Mancipe | Finalicé lógica de modificación en el frontend. | Probar flujos con David y corregir errores. | Hacer push de hu003 y solicitar revisión. |
-| HU003 | David Madiedo | Finalicé la lógica de actualización en backend. | Validación de la persistencia de datos modificados. | Verificar resultados y generar documentación técnica. |
+| HU003 | Alonso Mancipe | Finalicé la lógica de modificación de solicitudes en el frontend. | Ejecutar pruebas de modificación y ajustes de UI. | Documentar la historia HU003 y crear el Pull Request. |
+| HU004 | David Madiedo | Implementé la lógica de eliminación desde el backend. | Realizar pruebas de eliminación y revisión de errores. | Subir la rama hu004 y documentar la historia. |
 
 ---
 
@@ -73,5 +73,5 @@ h3. Daily 6
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU004 | David Madiedo | Inicié implementación para eliminar solicitudes. | Establecer reglas de seguridad y validación para la eliminación. | Finalizar lógica de eliminación y hacer commit a hu004. |
-| HU004 | Alonso Mancipe | Revisión de diseño para la vista de eliminación de tickets. | Apoyo en pruebas cruzadas para asegurar funcionamiento correcto. | Participar en la revisión final de HU004 y documentación. |
+| HU003 | Alonso Mancipe | Subí los últimos cambios de HU003 y generé el Pull Request. | Revisión conjunta de la funcionalidad y validación en entorno local. | Cerrar HU003 tras aprobación y merge en develop. |
+| HU004 | David Madiedo | Ejecuté pruebas de eliminación con múltiples usuarios. | Ajustes finales en controladores y manejo de errores. | Finalizar la historia HU004 e integrarla a la rama develop. |
