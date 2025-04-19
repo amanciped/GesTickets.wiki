@@ -7,7 +7,7 @@ h2. HU-05 - Autenticación de usuario
 # El acceso exitoso redirige al listado de solicitudes.
 # Si las credenciales fallan, se muestra mensaje de error. |
 |_. Mockups | "imagen" |
-|_. Autor| @infraestructura |
+|_. Autor| @AlonsoMancipe |
 
 h3. Revision
 
