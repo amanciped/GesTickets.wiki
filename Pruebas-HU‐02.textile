@@ -24,4 +24,7 @@ Se mostraron correctamente los tickets registrados.
 !https://github.com/user-attachments/assets/20080331-51ec-4218-98d6-5d0a423df07a(tickets)!
 
 # Pantallazo de registros listados desde *Postman*  
-!https://github.com/user-attachments/assets/e01d1b5f-2632-43ba-a9a9-0528e85fff90(postman)!
+!https://github.com/user-attachments/assets/e01d1b5f-2632-43ba-a9a9-0528e85fff90(postman1)!
+!https://github.com/user-attachments/assets/dcad673f-efba-4abc-8fde-b68c0f630f96(postman2)!
+!https://github.com/user-attachments/assets/741c8c81-c4a5-4016-b072-71cf2be4308e(postman3)!
+!https://github.com/user-attachments/assets/093199b-43d7-4088-8d34-16ea016b086e(postman4)!
