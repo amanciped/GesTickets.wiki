@@ -1,7 +1,7 @@
 h2. Resumen de Pruebas Funcionales
 
 |_. Historia de Usuario |_. Objetivo |_. Método de prueba |_. Resultado esperado |_. Estado |
-| HU-01: Creación de solicitud | Registrar solicitudes con título, descripción y categoría | POST desde Postman / Interfaz web | Solicitudes almacenadas en BD y visibles en /solicitudes/ver | ✔ Completada |
+| "HU-01":https://github.com/amanciped/GesTickets/wiki/Pruebas-HU-01: Creación de solicitud | Registrar solicitudes con título, descripción y categoría | POST desde Postman / Interfaz web | Solicitudes almacenadas en BD y visibles en /solicitudes/ver | ✔ Completada |
 | HU-02: Listar solicitudes | Visualizar todas las solicitudes registradas | Navegador y Postman | Listado muestra ID, Título, Descripción, Categoría, Prioridad, Estado | ✔ Completada |
 | HU-03: Modificación de solicitud | Editar datos de una solicitud existente | Edición en interfaz y PUT desde Postman | Cambios reflejados correctamente en BD | ✔ Completada |
 | HU-04: Eliminación de solicitud | Eliminar solicitudes antes de ser atendidas | Botón en vista /solicitudes/ver y DELETE desde Postman | Solicitudes eliminadas del listado y BD | ✔ Completada |
