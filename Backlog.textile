@@ -1,26 +1,30 @@
-|_. Código |_. Historia de Usuario                                |_. PHU* |_. Sprint 1 |_. Sprint 2 |_. Sprint 3 |_. Sprint 4 |_. Sprint 5 |_. Sprint 6 |
-| "HU-01":https://github.com/amanciped/GesTickets/wiki/HU001    | Creación de solicitud                                | M      | X          |            |            |            |            |            |
-| "HU-02":https://github.com/amanciped/GesTickets/wiki/HU002    | Listar solicitudes        			       | M      | X          |            |            |            |            |            |
-| "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003    | Modificación de solicitud                            | M      | X          |            |            |            |            |            |
-| "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004    | Eliminación de solicitud                             | M      | X          |            |            |            |            |            |
-| "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005    | Notificaciones de actualización                      | S      |            | X          |            |            |            |            |
-| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006    | Comunicación con el técnico                          | M      |            |            | X          |            |            |            |
-| "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007    | Búsqueda y filtrado de solicitudes                   | M      |            |            | X          |            |            |            |
-| "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008    | Asignación de solicitudes                            | M      |            |            |            | X          |            |            |
-| "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009    | Seguimiento de métricas                              | L      |            | X          |            |            |            |            |
-| "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010    | Seguridad en el acceso                               | L      |            |            |            | X          |            |            |
-| "HU-11":https://github.com/amanciped/GesTickets/wiki/HU011    | Acceso móvil                                         | M      |            |            |            |            | X          |            |
-| "HU-12":https://github.com/amanciped/GesTickets/wiki/HU012    | Experiencia de usuario optimizada                    | S      |            |            |            |            |            | X          |
-| "HU-13":https://github.com/amanciped/GesTickets/wiki/HU013    | Soporte técnico y actualizaciones                    | S      |            |            |            |            |            | X          |
+|_. Código |_. Historia de Usuario                                |_. PHU* |_. Sprint 1 |_. Sprint 2 |
+| "HU-01":https://github.com/amanciped/GesTickets/wiki/HU001    | Creación de solicitud                                | M      | X          |            |
+| "HU-02":https://github.com/amanciped/GesTickets/wiki/HU002    | Listar solicitudes                                   | M      | X          |            |
+| "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003    | Modificación de solicitud                            | M      | X          |            |
+| "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004    | Eliminación de solicitud                             | M      | X          |            |
+| "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005    | Autenticación de usuario                             | M      | X          |            |
+| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006    | Registro de usuario                                  | M      | X          |            |
+| "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007    | Asignación de ticket                                 | M      |            | X          |
+| "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008    | Añadir comentarios a ticket                          | M      |            | X          |
+| "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009    | Resolución de ticket                                 | M      |            | X          |
+| "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010    | Consulta de ticket histórico                         | M      |            | X          |
+
 
 ---
 
 h2. sprint backlog 1
 
 |_. Código |_. Historia de Usuario |_. PHU* |_. Responsable |
-| "HU-01":https://github.com/amanciped/GesTickets/wiki/HU001 | Creación de solicitud  | M | @Alonso_Mancipe |
-| "HU-02":https://github.com/amanciped/GesTickets/wiki/HU002 | Listar solicitudes  | M | @David_Madiedo |
-| "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003 | Modificación de solicitud  | M | @Alonso_Mancipe |
+| "HU-01":https://github.com/amanciped/GesTickets/wiki/HU001 | Creación de solicitud | M | @Alonso_Mancipe |
+| "HU-02":https://github.com/amanciped/GesTickets/wiki/HU002 | Listar solicitudes | M | @David_Madiedo |
+| "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003 | Modificación de solicitud | M | @Alonso_Mancipe |
 | "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004 | Eliminacion de solicitud | M | @David_Madiedo |
+| "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005 | Autenticación de usuario | M | @Alonso_Mancipe |
+| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006 | Registro de usuario | M | @David_Madiedo |
+| "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007 | Asignación de ticket | M | @Alonso_Mancipe |
+| "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008 | Añadir comentarios a ticket | M | @David_Madiedo |
+| "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009 | Resolución de ticket | M | @Alonso_Mancipe |
+| "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010 | Consulta de ticket histórico | M | @David_Madiedo |
 
 ---
