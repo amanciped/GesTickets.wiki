@@ -1,0 +1,29 @@
+h3. HU-03: Modificación de solicitud
+
+*Objetivo:*  
+Permitir al usuario editar los datos de una solicitud existente.
+
+*Procedimiento:*  
+* Se hizo clic en el botón *"Editar"* en la vista de lista.
+* Se modificaron campos como el título y la descripción desde el formulario:  
+<pre>formulario.html</pre>
+
+*Registro 1 inicial:*  
+_(Insertar datos originales del registro antes de la edición)_
+
+*Campos editados:*  
+_(Indicar qué campos fueron modificados)_
+
+*Registro 1 final:*  
+_(Insertar datos del registro luego de la edición)_
+
+* También se pudo enviar una petición *PUT* desde Postman al endpoint:  
+<pre>/solicitudes/actualizar/{id}</pre>  
+con un JSON parcial o completo del registro.
+
+*Evidencia visual:*  
+# Pantallazo de la base de datos actualizada desde *Postman*  
+_(Insertar imagen aquí)_
+
+*Resultado:*  
+La solicitud fue correctamente actualizada.
