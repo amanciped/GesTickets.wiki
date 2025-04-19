@@ -9,13 +9,13 @@ Permitir al usuario editar los datos de una solicitud existente.
 <pre>formulario.html</pre>
 
 *Registro 1 inicial:*  
-_(Insertar datos originales del registro antes de la edición)_
+!https://github.com/user-attachments/assets/c34e2b2c-79d7-4330-b13c-ce8a1c6c47b8(datos1)!
 
 *Campos editados:*  
-_(Indicar qué campos fueron modificados)_
+!https://github.com/user-attachments/assets/e60f64ca-ecf1-4807-9dc0-187983763876(datos2)!
 
 *Registro 1 final:*  
-_(Insertar datos del registro luego de la edición)_
+!https://github.com/user-attachments/assets/a4b895a3-596e-4e64-9f86-073189c9c14c(datos3)!
 
 * También se pudo enviar una petición *PUT* desde Postman al endpoint:  
 <pre>/solicitudes/actualizar/{id}</pre>  
@@ -23,7 +23,8 @@ con un JSON parcial o completo del registro.
 
 *Evidencia visual:*  
 # Pantallazo de la base de datos actualizada desde *Postman*  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/543e7d6b-162b-4a9d-91e0-dd789fbe9b08(datos4)!
 
 *Resultado:*  
 La solicitud fue correctamente actualizada.
+!https://github.com/user-attachments/assets/5c292e0e-7f55-4aed-a9ef-f0ce7e032cad(datos5)!
