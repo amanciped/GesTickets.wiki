@@ -1,5 +1,3 @@
-h2. PRUEBAS FUNCIONALES POR HISTORIA DE USUARIO (HU)
-
 h3. HU-01: Creación de solicitud
 
 *Objetivo:* Permitir al usuario registrar una solicitud de soporte indicando título, descripción y una categoría (Software o Hardware).
