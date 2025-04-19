@@ -1,13 +1,13 @@
-h2. HU-05 - Notificaciones de actualización
+h2. HU-05 - Autenticación de usuario
 
 |_. Código | HU-05 |
-|_. Nombre | Notificaciones de actualización |
-|_. Descripción | Como usuario, quiero recibir notificaciones en la aplicación cuando mi solicitud cambie de estado, para estar informado en todo momento. |
-|_. Criterios de Aceptación | # El usuario recibe notificaciones cuando su solicitud cambia de estado.  
-* Las notificaciones pueden configurarse para ser enviadas por email o dentro de la aplicación.  
-* Se permite activar o desactivar las notificaciones en la configuración de usuario. |
+|_. Nombre | Autenticación de usuario |
+|_. Descripción | Como usuario, quiero ingresar al sistema con mis credenciales, para acceder a mis solicitudes y datos personales. |
+|_. Criterios de Aceptación | # El sistema permite login con usuario y contraseña.
+# El acceso exitoso redirige al listado de solicitudes.
+# Si las credenciales fallan, se muestra mensaje de error. |
 |_. Mockups | "imagen" |
-|_. Autor| @DavidMadiedo |
+|_. Autor| @infraestructura |
 
 h3. Revision
 
