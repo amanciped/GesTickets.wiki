@@ -1,11 +1,11 @@
-h2. HU-07 - Búsqueda y filtrado de solicitudes
+h2. HU-07 - Asignación de ticket
 
 |_. Código | HU-07 |
-|_. Nombre | Búsqueda y filtrado de solicitudes |
-|_. Descripción | Como usuario, quiero buscar y filtrar solicitudes por estado, prioridad, fecha o técnico asignado, para gestionar mis solicitudes de manera eficiente. |
-|_. Criterios de Aceptación | # El usuario puede filtrar solicitudes por estado (Pendiente, En proceso, Resuelta).  
-* Se pueden buscar solicitudes ingresando palabras clave.  
-* Los filtros pueden combinarse para mejorar la búsqueda. |
+|_. Nombre | Asignación de ticket |
+|_. Descripción | Como agente de soporte, quiero asignarme un ticket o asignarlo a otro agente, para que un responsable específico gestione la solicitud. |
+|_. Criterios de Aceptación | # El agente puede seleccionar un ticket y asignarse.
+# Puede reasignar el ticket a otro agente.
+# El sistema registra el agente responsable en el ticket. |
 |_. Mockups | "imagen" |
 |_. Autor| @DavidMadiedo |
 
