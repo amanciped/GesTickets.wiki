@@ -1,11 +1,11 @@
-h2. HU-10 - Seguridad en el acceso
+h2. HU-10 - Consulta de ticket histórico
 
 |_. Código | HU-10 |
-|_. Nombre | Seguridad en el acceso |
-|_. Descripción | Como administrador, quiero garantizar que solo usuarios autorizados accedan a la aplicación, para proteger la información sensible del sistema. |
-|_. Criterios de Aceptación | # El sistema implementa autenticación segura con usuario y contraseña.  
-* Se permite el acceso mediante autenticación en dos pasos.  
-* Los usuarios inactivos por un tiempo prolongado son cerrados automáticamente. |
+|_. Nombre | Consulta de ticket histórico |
+|_. Descripción | Como usuario, quiero consultar mis tickets anteriores ya cerrados, para revisar soluciones aplicadas o confirmar atención pasada. |
+|_. Criterios de Aceptación | # El usuario puede filtrar sus tickets por estado 'Cerrado'.
+# Los tickets resueltos muestran el historial completo.
+# Se puede acceder al detalle igual que con los tickets activos. |
 |_. Mockups | "imagen" |
 |_. Autor| @AlonsoMancipe |
 
