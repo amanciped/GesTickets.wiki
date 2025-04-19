@@ -6,24 +6,25 @@ Permitir al usuario ingresar con sus credenciales de acceso.
 *Desde navegador:*  
 * Se permite realizar el *login* desde la siguiente URL:  
 <pre>http://localhost:8081/usuarios/login</pre>
+!https://github.com/user-attachments/assets/16ac3ce5-3187-4f5f-8292-4ff0db74b5b9(datos51)!
 
 *Procedimiento y evidencias:*
 
 # En la base de datos:  
 * Se insertó un usuario de prueba mediante una petición *POST* realizada desde *Postman*.
 
-_(Insertar imagen del JSON enviado o pantallazo del usuario insertado)_
+!https://github.com/user-attachments/assets/119ebce8-283f-4435-91ba-ab285cb16468(datos52)!
 
 # Validación en la base de datos:  
 * Se verificó la correcta inserción del usuario.
 
-_(Insertar imagen de la tabla de usuarios mostrando el nuevo registro)_
+!https://github.com/user-attachments/assets/a899e753-e2e1-41c0-a5ad-a99d356d8928(datos53)!
 
 # Validación de autenticación:  
 * Se realizó el proceso de login utilizando las credenciales creadas.
 * El sistema permitió el acceso y mostró la información asociada al usuario autenticado.
 
-_(Insertar imagen del login exitoso y/o la vista post-login)_
+!https://github.com/user-attachments/assets/383d1d61-5f63-4755-9df1-706b2d71c86e(datos54)!
 
 *Resultado:*  
 La autenticación fue exitosa. Se confirma que el sistema permite el ingreso solo con credenciales válidas y muestra la información del usuario autenticado.
