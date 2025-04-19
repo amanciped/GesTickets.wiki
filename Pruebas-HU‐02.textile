@@ -21,7 +21,7 @@ Se mostraron correctamente los tickets registrados.
 *Evidencias visuales:*
 
 # Pantallazo vista desde *localhost:8081*  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/20080331-51ec-4218-98d6-5d0a423df07a(tickets)!
 
 # Pantallazo de registros listados desde *Postman*  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/e01d1b5f-2632-43ba-a9a9-0528e85fff90(postman)!
