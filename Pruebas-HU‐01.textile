@@ -109,6 +109,8 @@ _[... Se completaron 10 registros similares con diferentes combinaciones de tít
 
 # Pantallazo Registro 10  
 _(Insertar imagen aquí)_
+![Captura de pantalla 2025-04-18 194955](https://github.com/user-attachments/assets/eea1383f-f1c5-450a-8b49-bd434e09352f)
+
 
 # Base de datos con los registros de las pruebas  
 _(Insertar imagen aquí)_
