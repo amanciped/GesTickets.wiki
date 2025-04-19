@@ -11,4 +11,4 @@
 ** "Daily's":https://github.com/amanciped/GesTickets/wiki/Daily
 
 * Pruebas funcionales
-** "Pruebas":https://github.com/amanciped/GesTickets/wiki/Daily
+** "Pruebas":https://github.com/amanciped/GesTickets/wiki/Pruebas-funcionales
