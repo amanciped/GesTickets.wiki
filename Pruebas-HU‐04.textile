@@ -9,13 +9,13 @@ Permitir al usuario eliminar una solicitud antes de que sea atendida.
 
 *Evidencias del navegador:*  
 # Listado inicial con 10 registros  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/a8282c70-0a83-4ceb-abdc-d08794f05947(datos41)!
 
 # Eliminación del ticket con ID 34  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/8c7e19ac-88e3-4607-8271-727064471fd8(datos42)!
 
 # Nuevo listado con 9 registros y sin el ticket 34  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/19ce63c7-b115-44a7-8373-df4a232061e5(datos43)!
 
 *Desde Postman:*  
 * Se realizó una petición *DELETE* al endpoint:  
@@ -23,13 +23,13 @@ _(Insertar imagen aquí)_
 
 *Evidencias desde Postman:*  
 # Eliminación del ticket con ID 30  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/5a1f5c4c-6dfd-4ad0-8316-7b6973c7be95(datos44)!
 
-# Listado sin el ID 30  
-_(Insertar imagen aquí)_
+# Listado sin el ID 30
+!https://github.com/user-attachments/assets/212baccc-1bd2-46fe-bfce-855e22ca1ebd(datos45)!
 
 # Base de datos final con todas las pruebas realizadas  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/64174040-62ce-4677-928b-342d11b31eb0(datos46)!
 
 *Resultado:*  
 La eliminación de las solicitudes fue exitosa desde ambas interfaces: navegador y Postman.
