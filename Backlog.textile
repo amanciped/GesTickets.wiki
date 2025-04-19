@@ -4,7 +4,7 @@
 | "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003    | Modificación de solicitud                            | M      | X          |            |
 | "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004    | Eliminación de solicitud                             | M      | X          |            |
 | "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005    | Autenticación de usuario                             | M      | X          |            |
-| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006    | Registro de usuario                                  | M      | X          |            |
+| "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006    | Registro de usuario                                  | M      |            | X          |
 | "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007    | Asignación de ticket                                 | M      |            | X          |
 | "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008    | Añadir comentarios a ticket                          | M      |            | X          |
 | "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009    | Resolución de ticket                                 | M      |            | X          |
@@ -21,10 +21,13 @@ h2. sprint backlog 1
 | "HU-03":https://github.com/amanciped/GesTickets/wiki/HU003 | Modificación de solicitud | M | @Alonso_Mancipe |
 | "HU-04":https://github.com/amanciped/GesTickets/wiki/HU004 | Eliminacion de solicitud | M | @David_Madiedo |
 | "HU-05":https://github.com/amanciped/GesTickets/wiki/HU005 | Autenticación de usuario | M | @Alonso_Mancipe |
+
+---
+
+h2. sprint backlog 2
+
 | "HU-06":https://github.com/amanciped/GesTickets/wiki/HU006 | Registro de usuario | M | @David_Madiedo |
 | "HU-07":https://github.com/amanciped/GesTickets/wiki/HU007 | Asignación de ticket | M | @Alonso_Mancipe |
 | "HU-08":https://github.com/amanciped/GesTickets/wiki/HU008 | Añadir comentarios a ticket | M | @David_Madiedo |
 | "HU-09":https://github.com/amanciped/GesTickets/wiki/HU009 | Resolución de ticket | M | @Alonso_Mancipe |
 | "HU-10":https://github.com/amanciped/GesTickets/wiki/HU010 | Consulta de ticket histórico | M | @David_Madiedo |
-
----
