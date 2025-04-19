@@ -27,4 +27,4 @@ Se mostraron correctamente los tickets registrados.
 !https://github.com/user-attachments/assets/e01d1b5f-2632-43ba-a9a9-0528e85fff90(postman1)!
 !https://github.com/user-attachments/assets/dcad673f-efba-4abc-8fde-b68c0f630f96(postman2)!
 !https://github.com/user-attachments/assets/741c8c81-c4a5-4016-b072-71cf2be4308e(postman3)!
-!https://github.com/user-attachments/assets/093199b-43d7-4088-8d34-16ea016b086e(postman4)!
+!https://github.com/user-attachments/assets/eaa4fe28-1611-43d8-b634-ac4694bdc8d3(postman4)!
