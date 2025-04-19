@@ -1,12 +1,11 @@
-h2. HU-06 - Comunicación con el técnico
+h2. HU-06 - Registro de usuario
 
 |_. Código | HU-06 |
-|_. Nombre | Comunicación con el técnico |
-|_. Descripción | Como usuario, quiero enviar y recibir comentarios dentro de una solicitud, para mantener una comunicación efectiva con el técnico asignado. |
-|_. Criterios de Aceptación | # El usuario puede enviar comentarios en una solicitud abierta.  
-* Los técnicos pueden responder a los comentarios del usuario.  
-* Se permite adjuntar archivos en los comentarios.  
-* El historial de mensajes se mantiene dentro de la solicitud. |
+|_. Nombre | Registro de usuario |
+|_. Descripción | Como nuevo usuario, quiero registrarme en la plataforma, para poder crear solicitudes de soporte. |
+|_. Criterios de Aceptación | # El sistema solicita nombre, email y contraseña.
+# Se valida el formato del email y la fortaleza de la contraseña.
+# El usuario es redirigido al login tras registrarse. |
 |_. Mockups | "imagen" |
 |_. Autor| @DavidMadiedo |
 
