@@ -1,11 +1,11 @@
-h2. HU-09 - Seguimiento de métricas
+h2. HU-09 - Resolución de ticket
 
 |_. Código | HU-09 |
-|_. Nombre | Seguimiento de métricas |
-|_. Descripción | Como administrador, quiero visualizar un panel con métricas e informes de solicitudes resueltas, para evaluar el rendimiento del soporte técnico. |
-|_. Criterios de Aceptación | # Se genera un informe con solicitudes resueltas, en proceso y pendientes.  
-* Se presentan gráficos con tiempos de resolución promedio.  
-* El panel permite exportar los datos en formato CSV o PDF. |
+|_. Nombre | Resolución de ticket |
+|_. Descripción | Como agente de soporte, quiero marcar un ticket como resuelto, para indicar que la solicitud fue atendida correctamente. |
+|_. Criterios de Aceptación | # El agente puede cambiar el estado del ticket a 'Resuelto'.
+# El sistema registra la fecha de resolución.
+# El usuario puede ver el estado actualizado. |
 |_. Mockups | "imagen" |
 |_. Autor| @DavidMadiedo |
 
