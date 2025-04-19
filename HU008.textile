@@ -1,11 +1,11 @@
-h2. HU-08 - Asignación de solicitudes
+h2. HU-08 - Añadir comentarios a ticket
 
 |_. Código | HU-08 |
-|_. Nombre | Asignación de solicitudes |
-|_. Descripción | Como administrador, quiero asignar solicitudes de soporte a técnicos específicos, para optimizar la gestión del equipo de soporte. |
-|_. Criterios de Aceptación | # El administrador puede asignar solicitudes a técnicos disponibles.  
-* Los técnicos reciben notificaciones cuando se les asigna una solicitud.  
-* Se permite reasignar solicitudes si es necesario. |
+|_. Nombre | Añadir comentarios a ticket |
+|_. Descripción | Como agente de soporte, quiero añadir comentarios a un ticket, para mantener informado al usuario y documentar el proceso. |
+|_. Criterios de Aceptación | # El agente puede agregar comentarios visibles para el usuario.
+# Los comentarios quedan registrados con fecha y autor.
+# Los usuarios pueden ver estos comentarios en el detalle del ticket. |
 |_. Mockups | "imagen" |
 |_. Autor| @AlonsoMancipe |
 
