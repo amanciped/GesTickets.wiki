@@ -2,10 +2,12 @@
 
 ## Descripción del Proyecto
 
-El Gestor de Tickets de TI es una plataforma diseñada para optimizar la administración de incidentes y solicitudes dentro de los equipos de tecnología. Su objetivo es mejorar la eficiencia operativa mediante la automatización de tareas, la reducción de tiempos de respuesta y una gestión centralizada de los requerimientos.
+GesTickets es una aplicación móvil básica diseñada para gestionar solicitudes de soporte técnico dentro de una organización o equipo de TI. El sistema permite a los usuarios reportar incidentes o requerimientos, y a los agentes de soporte dar seguimiento, asignación y resolución de dichos tickets. El desarrollo se enfoca en una implementación simple, con funcionalidades esenciales para cubrir el ciclo de vida de una solicitud, sin contemplar aspectos avanzados como métricas, seguridad especializada o soporte post-implementación.
 
-Esta herramienta permite registrar, asignar, dar seguimiento y resolver tickets de manera organizada, garantizando una mejor comunicación entre usuarios y equipos de soporte. Con funciones avanzadas como la asignación automática de tickets, reportes en tiempo real y categorización inteligente de incidentes, el sistema proporciona una solución integral para la gestión de servicios tecnológicos.
 ![](https://files.oaiusercontent.com/file-QXGqbdpcUNzNuA4RMMJDpC?se=2025-02-22T00%3A39%3A28Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D604800%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D8ff704f4-315d-4690-b2bc-b3412983fcbb.webp&sig=lO9Xo3WMn%2B90/lB2hvJgl0qM7sAiG8y/G043d7BnzzM%3D)
+
+***
+
 ## Objetivos
 
 1. Optimizar la gestión de incidencias: Agilizar la resolución de problemas mediante un sistema eficiente de registro y seguimiento de tickets.
