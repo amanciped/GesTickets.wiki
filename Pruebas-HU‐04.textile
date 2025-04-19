@@ -1,0 +1,35 @@
+h3. HU-04: Eliminación de solicitud
+
+*Objetivo:*  
+Permitir al usuario eliminar una solicitud antes de que sea atendida.
+
+*Desde navegador:*  
+* Se eliminaron tickets usando el botón *"Eliminar"* visible en la vista:  
+<pre>/solicitudes/ver</pre>
+
+*Evidencias del navegador:*  
+# Listado inicial con 10 registros  
+_(Insertar imagen aquí)_
+
+# Eliminación del ticket con ID 34  
+_(Insertar imagen aquí)_
+
+# Nuevo listado con 9 registros y sin el ticket 34  
+_(Insertar imagen aquí)_
+
+*Desde Postman:*  
+* Se realizó una petición *DELETE* al endpoint:  
+<pre>/solicitudes/eliminar/{id}</pre>
+
+*Evidencias desde Postman:*  
+# Eliminación del ticket con ID 30  
+_(Insertar imagen aquí)_
+
+# Listado sin el ID 30  
+_(Insertar imagen aquí)_
+
+# Base de datos final con todas las pruebas realizadas  
+_(Insertar imagen aquí)_
+
+*Resultado:*  
+La eliminación de las solicitudes fue exitosa desde ambas interfaces: navegador y Postman.
