@@ -108,8 +108,9 @@ _[... Se completaron 10 registros similares con diferentes combinaciones de tít
 *Evidencias visuales:*
 
 # Pantallazo Registro 10  
-_(Insertar imagen aquí)_
 !https://github.com/user-attachments/assets/eea1383f-f1c5-450a-8b49-bd434e09352f(Registro 10)!
 
 # Base de datos con los registros de las pruebas  
-_(Insertar imagen aquí)_
+!https://github.com/user-attachments/assets/482ea8bb-43cb-4295-b31f-b937772c438e(base de datos)!
+
+
