@@ -9,15 +9,19 @@ Permitir al usuario registrarse.
 * Se completan los campos requeridos para crear un nuevo usuario.
 * Al enviar el formulario, el usuario queda registrado exitosamente y puede utilizar esas credenciales para autenticarse posteriormente.
 
+!https://github.com/user-attachments/assets/98423030-9e9d-41df-a585-dbae8d2c7749(datos61)!
+
 *Desde Postman:*  
 * También se realizó el registro enviando una petición *POST* con los datos del nuevo usuario.
 
-_(Insertar pantallazo del JSON enviado desde Postman)_
+!https://github.com/user-attachments/assets/de1f4790-32ee-4ea7-99e4-c3a81fb5f2a4(datos62)!
 
 *En la base de datos:*  
 * Se validó que el nuevo usuario aparece correctamente insertado en la tabla correspondiente.
 
-_(Insertar imagen de la tabla con el nuevo registro)_
+!https://github.com/user-attachments/assets/4f7bfc26-2d5e-4d51-997d-053b3cb597c3(datos63)!
 
 *Resultado:*  
 El registro fue exitoso tanto desde la interfaz web como desde Postman. El usuario quedó registrado en la base de datos y puede iniciar sesión utilizando las credenciales creadas.
+
+!https://github.com/user-attachments/assets/30d308e3-fb91-471d-a326-243c08cebd5f(datos64)!
