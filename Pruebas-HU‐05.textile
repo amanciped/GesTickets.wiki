@@ -1,0 +1,29 @@
+h3. HU-05: Autenticar
+
+*Objetivo:*  
+Permitir al usuario ingresar con sus credenciales de acceso.
+
+*Desde navegador:*  
+* Se permite realizar el *login* desde la siguiente URL:  
+<pre>http://localhost:8081/usuarios/login</pre>
+
+*Procedimiento y evidencias:*
+
+# En la base de datos:  
+* Se insertó un usuario de prueba mediante una petición *POST* realizada desde *Postman*.
+
+_(Insertar imagen del JSON enviado o pantallazo del usuario insertado)_
+
+# Validación en la base de datos:  
+* Se verificó la correcta inserción del usuario.
+
+_(Insertar imagen de la tabla de usuarios mostrando el nuevo registro)_
+
+# Validación de autenticación:  
+* Se realizó el proceso de login utilizando las credenciales creadas.
+* El sistema permitió el acceso y mostró la información asociada al usuario autenticado.
+
+_(Insertar imagen del login exitoso y/o la vista post-login)_
+
+*Resultado:*  
+La autenticación fue exitosa. Se confirma que el sistema permite el ingreso solo con credenciales válidas y muestra la información del usuario autenticado.
