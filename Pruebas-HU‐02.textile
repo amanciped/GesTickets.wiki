@@ -1,0 +1,27 @@
+h3. HU-02: Listar solicitudes
+
+*Objetivo:*  
+Permitir al usuario visualizar todas las solicitudes previamente registradas.
+
+*Evidencia:*  
+* Desde el navegador accediendo a:  
+<pre>http://localhost:8081/solicitudes/ver</pre>  
+Se mostraron correctamente los tickets registrados.
+
+* Cada fila del listado incluía:  
+** ID  
+** Título  
+** Descripción  
+** Categoría  
+** Prioridad (inicialmente vacía)  
+** Estado (inicialmente vacío)
+
+* Desde Postman igualmente se evidencian todos y cada uno de los registros anteriormente hechos.
+
+*Evidencias visuales:*
+
+# Pantallazo vista desde *localhost:8081*  
+_(Insertar imagen aquí)_
+
+# Pantallazo de registros listados desde *Postman*  
+_(Insertar imagen aquí)_
