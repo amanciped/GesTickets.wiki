@@ -2,31 +2,30 @@ h1. Requerimientos de GesTickets
 
 GesTickets es una aplicación móvil diseñada para optimizar la gestión de tickets de soporte técnico en equipos de TI. A continuación, se presentan los requerimientos organizados en las categorías mencionadas.
 
-h2. 1. Requerimientos Funcionales del Usuario
+h2. 1. Requerimientos Funcionales (RF)
 
-Estos requisitos describen las funcionalidades que la aplicación debe proporcionar a los usuarios generales.
-
-|_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RFU-01 | Los usuarios pueden registrar, modificar o eliminar una solicitud de soporte mediante una interfaz sencilla que incluye título, descripción, prioridad y estado. | @DavidMadiedo | Juan |
-| RFU-02 | Los usuarios reciben notificaciones en la aplicación para informarles sobre cambios relevantes en sus solicitudes. | @DavidMadiedo | Juan |
-| RFU-03 | Usuarios y técnicos pueden comunicarse dentro de cada solicitud mediante un sistema integrado de comentarios. | @DavidMadiedo | Juan |
-| RFU-04 | Los usuarios pueden buscar y filtrar solicitudes por estado, prioridad o fecha de creación o técnico asignado gracias a filtros y herramientas de búsqueda intuitivos. | @AlonsoMancipe | Juan |
-
-h2. 2. Requerimientos Funcionales del Administrador
-
-Estos requisitos detallan las funcionalidades exclusivas para los administradores del sistema.
+Estos requisitos describen las funcionalidades que la aplicación debe proporcionar.
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RFA-01 | La aplicación permite asignar solicitudes a técnicos específicos y hacer seguimiento de su progreso de forma automática. | @AlonsoMancipe | Joseph |
-| RFA-02 | Los administradores pueden visualizar solicitudes resueltas. | @DavidMadiedo | Joseph |
-| RFA-03 | El acceso a la aplicación está restringido a usuarios autorizados mediante un proceso de inicio de sesión seguro. | @AlonsoMancipe | Joseph |
+| RF-01 | El sistema debe permitir el registro de nuevos usuarios. | @DavidMadiedo | Juan |
+| RF-02 | El sistema debe permitir que los usuarios inicien sesión con credenciales. | @DavidMadiedo | Juan |
+| RF-03 | El usuario autenticado debe poder crear nuevas solicitudes de soporte. | @DavidMadiedo | Juan |
+| RF-04 | El usuario debe poder consultar una lista de sus solicitudes creadas. | @AlonsoMancipe | Juan |
+| RF-05 | El usuario debe poder editar o eliminar sus solicitudes en estado abierto. | @DavidMadiedo | Juan |
+| RF-06 | El agente debe poder ver todas las solicitudes no asignadas. | @AlonsoMancipe | Juan |
+| RF-07 | El agente debe poder asignarse o asignar una solicitud a otro agente. | @DavidMadiedo | Juan |
+| RF-08 | El sistema debe permitir agregar comentarios en una solicitud por parte del usuario y del agente. | @AlonsoMancipe | Juan |
+| RF-09 | El agente debe poder cambiar el estado de una solicitud a "Resuelto". | @DavidMadiedo | Juan |
+| RF-10 | El usuario debe poder consultar solicitudes históricas (resueltas/cerradas). | @AlonsoMancipe | Juan |
 
-h2. 3. Requerimientos No Funcionales
+h2. 2. Requerimientos No Funcionales (RNF)
 
 Estos requisitos describen características que afectan la experiencia de usuario y el rendimiento del sistema.
 
 |_. Código |_. Descripción |_. Rol |_. Usuario Funcional |
-| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles con Android e iOS. | @AlonsoMancipe | Juan y Joseph |
-| RNF-02 | La interfaz debe ser intuitiva y cumplir con principios de usabilidad para facilitar la navegación. | @AlonsoMancipe | Juan y Joseph |
-| RNF-03 | El tiempo de respuesta de la aplicación debe ser inferior a 5 segundos para las operaciones comunes. | @AlonsoMancipe | Juan y Joseph |
-| RNF-04 | Se debe garantizar soporte técnico y actualizaciones periódicas para corregir errores y mejorar funcionalidades. | @AlonsoMancipe | Juan y Joseph |
+| RNF-01 | La aplicación debe ser desarrollada para dispositivos móviles. | @AlonsoMancipe | Joseph |
+| RNF-02 | La interfaz debe ser simple y fácil de entender para usuarios sin conocimientos técnicos. | @DavidMadiedo | Joseph |
+| RNF-03 | La respuesta del sistema a cada acción no debe superar los 2 segundos. | @AlonsoMancipe | Joseph |
+| RNF-04 | La aplicación debe funcionar correctamente en modo online u offline. | @DavidMadiedo | Joseph |
+| RNF-05 | El sistema debe validar campos obligatorios antes de enviar cualquier formulario. | @AlonsoMancipe | Joseph |
+
