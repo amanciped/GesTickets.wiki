@@ -1,54 +1,41 @@
 h2. Daily Scrum
 
-h3. Daily 1
-📅 Fecha: 25-03-2025 ⏰ Hora: 10:00 AM
+h3. Daily 8
+📅 Fecha: 07-05-2025 ⏰ Hora: 8:00 PM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU001 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para crear solicitudes. | Desarrollar el formulario y lógica de creación de tickets. | Finalizar HU001 y subir los cambios a la rama correspondiente. |
-| HU002 | David Madiedo | Comencé la implementación para listar solicitudes de los usuarios. | Establecer consultas y controladores para la vista de lista. | Validar y probar la funcionalidad para subirla a GitHub. |
+| HU001 | Alonso Mancipe | Inicie el desarrollo del front de la hu001. | Finalizando el desarrollo de front. | Realizar merge con las HU en github. |
+| HU002 | David Madiedo | Inicie el desarrollo del front de la hu002. | Finalizando el desarrollo de front. | Realizar merge con las HU en github. |
 
 ---
 
-h3. Daily 2
-📅 Fecha: 28-03-2025 ⏰ Hora: 10:00 AM
+h3. Daily 7
+📅 Fecha: 02-05-2025 ⏰ Hora: 8:40 PM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU001 | Alonso Mancipe | Avancé en la validación de los campos del formulario de creación. | Pruebas de creación de tickets y revisión de errores. | Documentar HU001 y crear Pull Request hacia develop. |
-| HU002 | David Madiedo | Terminé la integración de la lógica para listar tickets. | Ejecutar pruebas con diferentes datos de usuarios. | Subir la rama hu002 con la funcionalidad completa. |
+| HU001 | Alonso Mancipe | Realice la conexión a render de la BD. | Sincronizar la BD de render. | Desarrollar el front de la hu001. |
+| HU002 | David Madiedo | Elimine los bug de las anteriores HU. | Realizo el merge de develop con las correcciones. | Desarrollar el front de la hu002. |
 
 ---
 
-h3. Daily 3
-📅 Fecha: 01-04-2025 ⏰ Hora: 10:00 AM
+h3. Daily 6
+📅 Fecha: 11-04-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU001 | Alonso Mancipe | Completé la funcionalidad de creación de tickets y validaciones. | Revisión de código y pruebas de integración. | Hacer merge de HU001 a develop y cerrar la historia. |
-| HU002 | David Madiedo | Validé la funcionalidad de listar solicitudes. | Coordinación de pruebas de HU002 con Alonso. | Cerrar la historia y planear siguiente tarea. |
-
----
-
-h3. Daily 4
-📅 Fecha: 04-04-2025 ⏰ Hora: 10:00 AM
-*Asistentes:* 
-
-- ✅ _'Alonso Mancipe - Desarrollador'_
-- ✅ _'David Madiedo - Desarrollador'_
-
-|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU003 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para modificar solicitudes. | Crear lógica de edición y validaciones en el frontend. | Finalizar HU003 y subir cambios a la rama correspondiente. |
-| HU004 | David Madiedo | Configuré el entorno para la funcionalidad de eliminación de solicitudes. | Desarrollar lógica de backend para eliminar registros. | Probar funcionamiento y asegurar integridad de datos eliminados. |
+| HU003 | Alonso Mancipe | Subí los últimos cambios de HU003 y generé el Pull Request. | Revisión conjunta de la funcionalidad y validación en entorno local. | Cerrar HU003 tras aprobación y merge en develop. |
+| HU004 | David Madiedo | Ejecuté pruebas de eliminación con múltiples usuarios. | Ajustes finales en controladores y manejo de errores. | Finalizar la historia HU004 e integrarla a la rama develop. |
 
 ---
 
@@ -65,13 +52,52 @@ h3. Daily 5
 
 ---
 
-h3. Daily 6
-📅 Fecha: 11-04-2025 ⏰ Hora: 10:00 AM
+h3. Daily 4
+📅 Fecha: 04-04-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU003 | Alonso Mancipe | Subí los últimos cambios de HU003 y generé el Pull Request. | Revisión conjunta de la funcionalidad y validación en entorno local. | Cerrar HU003 tras aprobación y merge en develop. |
-| HU004 | David Madiedo | Ejecuté pruebas de eliminación con múltiples usuarios. | Ajustes finales en controladores y manejo de errores. | Finalizar la historia HU004 e integrarla a la rama develop. |
+| HU003 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para modificar solicitudes. | Crear lógica de edición y validaciones en el frontend. | Finalizar HU003 y subir cambios a la rama correspondiente. |
+| HU004 | David Madiedo | Configuré el entorno para la funcionalidad de eliminación de solicitudes. | Desarrollar lógica de backend para eliminar registros. | Probar funcionamiento y asegurar integridad de datos eliminados. |
+
+---
+
+h3. Daily 3
+📅 Fecha: 01-04-2025 ⏰ Hora: 10:00 AM
+*Asistentes:* 
+
+- ✅ _'Alonso Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Alonso Mancipe | Completé la funcionalidad de creación de tickets y validaciones. | Revisión de código y pruebas de integración. | Hacer merge de HU001 a develop y cerrar la historia. |
+| HU002 | David Madiedo | Validé la funcionalidad de listar solicitudes. | Coordinación de pruebas de HU002 con Alonso. | Cerrar la historia y planear siguiente tarea. |
+
+---
+
+h3. Daily 2
+📅 Fecha: 28-03-2025 ⏰ Hora: 10:00 AM
+*Asistentes:* 
+
+- ✅ _'Alonso Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Alonso Mancipe | Avancé en la validación de los campos del formulario de creación. | Pruebas de creación de tickets y revisión de errores. | Documentar HU001 y crear Pull Request hacia develop. |
+| HU002 | David Madiedo | Terminé la integración de la lógica para listar tickets. | Ejecutar pruebas con diferentes datos de usuarios. | Subir la rama hu002 con la funcionalidad completa. |
+
+---
+
+h3. Daily 1
+📅 Fecha: 25-03-2025 ⏰ Hora: 10:00 AM
+*Asistentes:* 
+
+- ✅ _'Alonso Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU001 | Alonso Mancipe | Inicié el desarrollo de la funcionalidad para crear solicitudes. | Desarrollar el formulario y lógica de creación de tickets. | Finalizar HU001 y subir los cambios a la rama correspondiente. |
+| HU002 | David Madiedo | Comencé la implementación para listar solicitudes de los usuarios. | Establecer consultas y controladores para la vista de lista. | Validar y probar la funcionalidad para subirla a GitHub. |
