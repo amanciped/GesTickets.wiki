@@ -1,7 +1,7 @@
 h2. Daily Scrum
 
 h3. Daily 16
-📅 Fecha: 06-05-2025 ⏰ Hora: 8:00 PM
+📅 Fecha: 16-05-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
@@ -15,7 +15,7 @@ h3. Daily 16
 ---
 
 h3. Daily 15
-📅 Fecha: 13-05-2025 ⏰ Hora: 8:00 PM
+📅 Fecha: 13-05-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
@@ -30,7 +30,7 @@ h3. Daily 15
 ---
 
 h3. Daily 14
-📅 Fecha: 09-05-2025 ⏰ Hora: 8:00 PM
+📅 Fecha: 09-05-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
@@ -45,7 +45,7 @@ h3. Daily 14
 ---
 
 h3. Daily 13
-📅 Fecha: 06-05-2025 ⏰ Hora: 8:00 PM
+📅 Fecha: 06-05-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
