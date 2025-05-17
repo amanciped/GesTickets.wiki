@@ -33,9 +33,9 @@ h3. Daily 11
 - ✅ ‘David Madiedo – Desarrollador’
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU009 | Alonso Mancipe | Finalicé backend para registro de cambios con logs detallados. | Historia cerrada. | Apoyar pruebas de integración con frontend. |
-| HU010 | David Madiedo | Implementé backend para gestión de prioridades de solicitudes. | Probar funcionalidad y validar con datos de ejemplo. | Documentar historia y cerrar tras validación conjunta. |
-| HU008 | David Madiedo | Integración de notificaciones con eventos completada. | Historia cerrada. | Preparar retro y reporte técnico final. |
+| HU009 | Alonso Mancipe | Terminé lógica de resolución y validaciones para estados finales. | Historia cerrada. | Apoyar pruebas de consulta histórica (HU010). |
+| HU010 | David Madiedo | Desarrollé endpoints para consultar tickets cerrados por usuario. | Probar filtros por fecha y categoría. | Documentar HU010 y cerrar tras validación funcional. |
+| HU008 | David Madiedo | Documentación y merge completado tras revisión. | Historia cerrada. | Participar en revisión general del módulo. |
 
 ---
 
@@ -46,9 +46,9 @@ h3. Daily 10
 - ✅ ‘David Madiedo – Desarrollador’
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU007 | Alonso Mancipe | Se realizó merge tras validaciones de funcionalidad. | Historia cerrada. | Comenzar HU009 – control de cambios en solicitudes. |
-| HU008 | David Madiedo | Finalicé lógica de notificaciones y manejo de errores SMTP. | Documentar historia y crear rama final. | Realizar integración con acciones del sistema. |
-| HU009 | Alonso Mancipe | Inicié desarrollo de auditoría para cambios en solicitudes. | Definir estructura de logs y triggers. | Implementar almacenamiento en base de datos. |
+| HU007 | Alonso Mancipe | Se aprobó y realizó merge tras pruebas completas. | Historia cerrada. | Iniciar desarrollo de HU009 (resolución de ticket). |
+| HU008 | David Madiedo | Finalicé lógica de comentarios y validación de permisos. | Probar visualización de comentarios por rol. | Documentar y cerrar la historia HU008. |
+| HU009 | Alonso Mancipe | Inicié backend para resolución de tickets con validación de estados. | Implementar cambio de estado y control de acceso. | Probar con distintos tipos de solicitudes. |
 
 ---
 
@@ -59,9 +59,9 @@ h3. Daily 9
 - ✅ ‘David Madiedo – Desarrollador’
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU007 | Alonso Mancipe | Completé lógica de asignación manual con pruebas exitosas. | Documentar y generar Pull Request. | Validar integración con HU005. |
-| HU008 | David Madiedo | Inicié implementación de notificaciones automáticas por correo. | Configurar servicio de envío SMTP y plantilla base. | Probar funcionamiento con eventos de creación y cierre. |
-| HU006 | David Madiedo | Validé formatos de exportación y corregí errores menores. | Historia cerrada. | Apoyar revisión cruzada de HU007. |
+| HU007 | Alonso Mancipe | Terminé la asignación de tickets y validaciones de agente responsable. | Probar flujo de asignación manual y automática. | Documentar HU007 y generar Pull Request. |
+| HU008 | David Madiedo | Inicié implementación de backend para añadir comentarios a tickets. | Crear rutas y lógica para guardar comentarios relacionados. | Validar funcionalidad con datos de prueba. |
+| HU006 | David Madiedo | Se cerró la historia tras pruebas y validación en entorno local. | Historia cerrada. | Apoyar revisión cruzada de HU007. |
 
 ---
 
@@ -72,9 +72,9 @@ h3. Daily 8
 - ✅ ‘David Madiedo – Desarrollador’
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU005 | Alonso Mancipe | Finalicé lógica de asignación automática con validaciones. | Ejecutar pruebas unitarias y control de errores. | Subir rama hu005 y documentar historia. |
-| HU006 | David Madiedo | Generé servicio para exportación de reportes. | Validar formatos y contenido exportado. | Realizar pruebas con diferentes roles. |
-| HU007 | Alonso Mancipe | Inicié diseño de controladores para asignación manual de responsables. | Implementar lógica con validación de disponibilidad. | Probar funcionalidad con base de datos simulada. |
+| HU005 | Alonso Mancipe | Terminé la lógica de login con control de sesiones activas. | Probar casos de error y flujos no autorizados. | Documentar HU005 y crear Pull Request. |
+| HU006 | David Madiedo | Finalicé validaciones de datos y encriptación de contraseñas. | Realizar pruebas funcionales del registro. | Documentar HU006 e integrarla a la rama develop. |
+| HU007 | Alonso Mancipe | Inicié lógica de backend para asignación de tickets a agentes. | Crear controladores y validaciones de disponibilidad. | Integrar con modelo de usuarios y solicitudes. |
 
 ---
 
@@ -85,8 +85,8 @@ h3. Daily 7
 - ✅ ‘David Madiedo – Desarrollador’
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU005 | Alonso Mancipe | Inicié estructura del backend para asignación de tickets. | Implementar lógica de asignación y validaciones. | Probar funcionamiento con roles definidos. |
-| HU006 | David Madiedo | Configuré modelos y rutas base para generación de reportes. | Desarrollar lógica de exportación de datos. | Integrar filtros por fecha y usuario. |
+| HU005 | Alonso Mancipe | Inicié el desarrollo del backend para autenticación de usuario. | Implementar lógica de login con validación de credenciales. | Probar flujo de inicio de sesión y gestionar sesiones. |
+| HU006 | David Madiedo | Definí la estructura de modelos y rutas para el registro de usuarios. | Implementar validaciones y almacenamiento seguro de contraseñas. | Realizar pruebas de registro con distintos perfiles. |
 
 ---
 
