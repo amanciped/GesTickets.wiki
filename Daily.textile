@@ -1,7 +1,7 @@
 h2. Daily Scrum
 
-h3. Daily 8
-📅 Fecha: 07-05-2025 ⏰ Hora: 8:00 PM
+h3. Daily 13
+📅 Fecha: 06-05-2025 ⏰ Hora: 8:00 PM
 *Asistentes:* 
 
 - ✅ _'Alonso Mancipe - Desarrollador'_
@@ -13,7 +13,7 @@ h3. Daily 8
 
 ---
 
-h3. Daily 7
+h3. Daily 12
 📅 Fecha: 02-05-2025 ⏰ Hora: 8:40 PM
 *Asistentes:* 
 
@@ -23,6 +23,70 @@ h3. Daily 7
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
 | HU001 | Alonso Mancipe | Realice la conexión a render de la BD. | Sincronizar la BD de render. | Desarrollar el front de la hu001. |
 | HU002 | David Madiedo | Elimine los bug de las anteriores HU. | Realizo el merge de develop con las correcciones. | Desarrollar el front de la hu002. |
+
+---
+
+h3. Daily 11  
+*📅 Fecha:* 29-04-2025 *⏰ Hora:* 10:00 AM  
+*Asistentes:*  
+- ✅ ‘Alonso Mancipe – Desarrollador’  
+- ✅ ‘David Madiedo – Desarrollador’
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU009 | Alonso Mancipe | Finalicé backend para registro de cambios con logs detallados. | Historia cerrada. | Apoyar pruebas de integración con frontend. |
+| HU010 | David Madiedo | Implementé backend para gestión de prioridades de solicitudes. | Probar funcionalidad y validar con datos de ejemplo. | Documentar historia y cerrar tras validación conjunta. |
+| HU008 | David Madiedo | Integración de notificaciones con eventos completada. | Historia cerrada. | Preparar retro y reporte técnico final. |
+
+---
+
+h3. Daily 10  
+*📅 Fecha:* 25-04-2025 *⏰ Hora:* 10:00 AM  
+*Asistentes:*  
+- ✅ ‘Alonso Mancipe – Desarrollador’  
+- ✅ ‘David Madiedo – Desarrollador’
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU007 | Alonso Mancipe | Se realizó merge tras validaciones de funcionalidad. | Historia cerrada. | Comenzar HU009 – control de cambios en solicitudes. |
+| HU008 | David Madiedo | Finalicé lógica de notificaciones y manejo de errores SMTP. | Documentar historia y crear rama final. | Realizar integración con acciones del sistema. |
+| HU009 | Alonso Mancipe | Inicié desarrollo de auditoría para cambios en solicitudes. | Definir estructura de logs y triggers. | Implementar almacenamiento en base de datos. |
+
+---
+
+h3. Daily 9  
+*📅 Fecha:* 22-04-2025 *⏰ Hora:* 10:00 AM  
+*Asistentes:*  
+- ✅ ‘Alonso Mancipe – Desarrollador’  
+- ✅ ‘David Madiedo – Desarrollador’
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU007 | Alonso Mancipe | Completé lógica de asignación manual con pruebas exitosas. | Documentar y generar Pull Request. | Validar integración con HU005. |
+| HU008 | David Madiedo | Inicié implementación de notificaciones automáticas por correo. | Configurar servicio de envío SMTP y plantilla base. | Probar funcionamiento con eventos de creación y cierre. |
+| HU006 | David Madiedo | Validé formatos de exportación y corregí errores menores. | Historia cerrada. | Apoyar revisión cruzada de HU007. |
+
+---
+
+h3. Daily 8  
+*📅 Fecha:* 18-04-2025 *⏰ Hora:* 10:00 AM  
+*Asistentes:*  
+- ✅ ‘Alonso Mancipe – Desarrollador’  
+- ✅ ‘David Madiedo – Desarrollador’
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU005 | Alonso Mancipe | Finalicé lógica de asignación automática con validaciones. | Ejecutar pruebas unitarias y control de errores. | Subir rama hu005 y documentar historia. |
+| HU006 | David Madiedo | Generé servicio para exportación de reportes. | Validar formatos y contenido exportado. | Realizar pruebas con diferentes roles. |
+| HU007 | Alonso Mancipe | Inicié diseño de controladores para asignación manual de responsables. | Implementar lógica con validación de disponibilidad. | Probar funcionalidad con base de datos simulada. |
+
+---
+
+h3. Daily 7  
+*📅 Fecha:* 15-04-2025 *⏰ Hora:* 10:00 AM  
+*Asistentes:*  
+- ✅ ‘Alonso Mancipe – Desarrollador’  
+- ✅ ‘David Madiedo – Desarrollador’
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU005 | Alonso Mancipe | Inicié estructura del backend para asignación de tickets. | Implementar lógica de asignación y validaciones. | Probar funcionamiento con roles definidos. |
+| HU006 | David Madiedo | Configuré modelos y rutas base para generación de reportes. | Desarrollar lógica de exportación de datos. | Integrar filtros por fecha y usuario. |
 
 ---
 
