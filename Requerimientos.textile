@@ -13,7 +13,7 @@ Estos requisitos describen las funcionalidades que la aplicación debe proporcio
 | RF-04 | El usuario debe poder consultar una lista de sus solicitudes creadas. | @AlonsoMancipe | Juan |
 | RF-05 | El usuario debe poder editar o eliminar sus solicitudes en estado abierto. | @DavidMadiedo | Juan |
 | RF-06 | El agente debe poder ver todas las solicitudes no asignadas. | @AlonsoMancipe | Juan |
-| RF-07 | El agente debe poder asignarse o asignar una solicitud a otro agente. | @DavidMadiedo | Juan |
+| RF-07 | El agente debe poder asignarse una solicitud. | @DavidMadiedo | Juan |
 | RF-08 | El sistema debe permitir agregar comentarios en una solicitud por parte del usuario y del agente. | @AlonsoMancipe | Juan |
 | RF-09 | El agente debe poder cambiar el estado de una solicitud a "Resuelto". | @DavidMadiedo | Juan |
 | RF-10 | El usuario debe poder consultar solicitudes históricas (resueltas/cerradas). | @AlonsoMancipe | Juan |
@@ -26,6 +26,5 @@ Estos requisitos describen características que afectan la experiencia de usuari
 | RNF-01 | La aplicación debe ser desarrollada para dispositivos móviles. | @AlonsoMancipe | Joseph |
 | RNF-02 | La interfaz debe ser simple y fácil de entender para usuarios sin conocimientos técnicos. | @DavidMadiedo | Joseph |
 | RNF-03 | La respuesta del sistema a cada acción no debe superar los 2 segundos. | @AlonsoMancipe | Joseph |
-| RNF-04 | La aplicación debe funcionar correctamente en modo online u offline. | @DavidMadiedo | Joseph |
-| RNF-05 | El sistema debe validar campos obligatorios antes de enviar cualquier formulario. | @AlonsoMancipe | Joseph |
+| RNF-04 | El sistema debe validar campos obligatorios antes de enviar cualquier formulario. | @AlonsoMancipe | Joseph |
 
