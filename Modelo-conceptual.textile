@@ -1,13 +1,71 @@
-h2. Modelo Conceptual
+h1. Modelo Conceptual
 
-El modelo conceptual de nuestro *Gestor de Tickets de TI* representa la estructura y relaciones fundamentales dentro del sistema. Este modelo proporciona una visión clara de cómo se organizan los datos y cómo interactúan los distintos componentes para garantizar una gestión eficiente de incidentes y solicitudes de soporte.
+El modelo conceptual de GesTickets refleja las entidades clave y sus relaciones dentro del sistema de gestión de tickets. A continuación se detallan las principales entidades, sus atributos y las relaciones entre ellas.
 
-h3. Entidades Principales
+h2. Entidades Principales
 
-|_. Entidad       |_. Atributos Clave                                        |_. Descripción                                             |_. Relaciones |
-| Usuario         | id_usuario, nombre, correo, contraseña, rol              | Representa a los usuarios del sistema, como técnicos y clientes. | - Ticket: Relacionado a través de @id_usuario@ |
-| Ticket          | id_ticket, titulo, descripcion, fecha_creacion, estado, prioridad, id_usuario, id_categoria | Representa una incidencia o solicitud de soporte. | - Usuario: Relacionado a través de @id_usuario@ <br> - Categoría: Relacionado a través de @id_categoria@ <br> - Comentario: Relacionado a través de @id_ticket@ <br> - Historial: Relacionado a través de @id_ticket@ |
-| Categoría       | id_categoria, nombre                                     | Clasifica los tipos de solicitudes o incidentes.         | - Ticket: Relacionado a través de @id_categoria@ |
-| Comentario      | id_comentario, contenido, fecha, autor, id_ticket        | Mensaje que forma parte de la comunicación entre el usuario y el técnico dentro de un ticket. | - Ticket: Relacionado a través de @id_ticket@ <br> - Usuario: Relacionado a través de @autor@ |
-| Historial       | id_historial, accion, fecha, id_ticket, realizado_por    | Registra las acciones realizadas sobre un ticket (creación, edición, cierre, etc.). | - Ticket: Relacionado a través de @id_ticket@ <br> - Usuario: Relacionado a través de @realizado_por@ |
+_. Entidad	_. Atributos Clave	_. Descripción	_. Relaciones
+Usuario	id_usuario, nombre, correo, contraseña, rol	Representa a los usuarios del sistema, incluyendo técnicos y clientes.	– Ticket: Un usuario puede crear múltiples tickets.
+– Comentario: Un usuario puede realizar múltiples comentarios en diferentes tickets.
+Ticket	id_ticket, titulo, descripcion, fecha_creacion, estado, prioridad, id_usuario, id_categoria	Representa una incidencia o solicitud de soporte.	– Usuario: Cada ticket es creado por un usuario.
+– Categoría: Cada ticket pertenece a una categoría.
+– Comentario: Un ticket puede tener múltiples comentarios asociados.
+– Historial: Un ticket puede tener múltiples entradas en el historial de cambios.
+Categoría	id_categoria, nombre	Clasifica los tipos de solicitudes o incidentes.	– Ticket: Una categoría puede tener múltiples tickets asociados.
+Comentario	id_comentario, contenido, fecha, autor, id_ticket	Mensaje que forma parte de la comunicación entre el usuario y el técnico dentro de un ticket.	– Ticket: Cada comentario está asociado a un ticket.
+– Usuario: Cada comentario es realizado por un usuario.
+Historial	id_historial, id_ticket, descripcion_cambio, fecha_cambio, id_usuario	Registra los cambios realizados en un ticket, como actualizaciones de estado o prioridad.	– Ticket: Cada entrada en el historial está asociada a un ticket.
+– Usuario: Cada cambio es realizado por un usuario.
 
+h2. Diagrama Entidad-Relación
+
+```mermaid
+erDiagram
+    USUARIO ||--o{ TICKET : crea
+    USUARIO ||--o{ COMENTARIO : escribe
+    USUARIO ||--o{ HISTORIAL : modifica
+
+    TICKET }o--|| CATEGORIA : pertenece
+    TICKET ||--o{ COMENTARIO : contiene
+    TICKET ||--o{ HISTORIAL : registra
+
+    USUARIO {
+        int id_usuario
+        string nombre
+        string correo
+        string contraseña
+        string rol
+    }
+
+    TICKET {
+        int id_ticket
+        string titulo
+        string descripcion
+        datetime fecha_creacion
+        string estado
+        string prioridad
+        int id_usuario
+        int id_categoria
+    }
+
+    CATEGORIA {
+        int id_categoria
+        string nombre
+    }
+
+    COMENTARIO {
+        int id_comentario
+        string contenido
+        datetime fecha
+        int id_usuario
+        int id_ticket
+    }
+
+    HISTORIAL {
+        int id_historial
+        string descripcion_cambio
+        datetime fecha_cambio
+        int id_ticket
+        int id_usuario
+    }
+```
