@@ -1,23 +1,74 @@
 h1. Modelo Conceptual
 
-El modelo conceptual de GesTickets refleja las entidades clave y sus relaciones dentro del sistema de gestión de tickets. A continuación se detallan las principales entidades, sus atributos y las relaciones entre ellas.
+El modelo conceptual de *GesTickets* define las entidades y relaciones principales del sistema de gestión de tickets. A continuación se presentan las entidades clave con sus atributos y relaciones.
 
-h2. Entidades Principales
+h2. Entidades
 
-_. Entidad	_. Atributos Clave	_. Descripción	_. Relaciones
-Usuario	id_usuario, nombre, correo, contraseña, rol	Representa a los usuarios del sistema, incluyendo técnicos y clientes.	– Ticket: Un usuario puede crear múltiples tickets.
-– Comentario: Un usuario puede realizar múltiples comentarios en diferentes tickets.
-Ticket	id_ticket, titulo, descripcion, fecha_creacion, estado, prioridad, id_usuario, id_categoria	Representa una incidencia o solicitud de soporte.	– Usuario: Cada ticket es creado por un usuario.
-– Categoría: Cada ticket pertenece a una categoría.
-– Comentario: Un ticket puede tener múltiples comentarios asociados.
-– Historial: Un ticket puede tener múltiples entradas en el historial de cambios.
-Categoría	id_categoria, nombre	Clasifica los tipos de solicitudes o incidentes.	– Ticket: Una categoría puede tener múltiples tickets asociados.
-Comentario	id_comentario, contenido, fecha, autor, id_ticket	Mensaje que forma parte de la comunicación entre el usuario y el técnico dentro de un ticket.	– Ticket: Cada comentario está asociado a un ticket.
-– Usuario: Cada comentario es realizado por un usuario.
-Historial	id_historial, id_ticket, descripcion_cambio, fecha_cambio, id_usuario	Registra los cambios realizados en un ticket, como actualizaciones de estado o prioridad.	– Ticket: Cada entrada en el historial está asociada a un ticket.
-– Usuario: Cada cambio es realizado por un usuario.
+h3. Usuario
+
+* *id_usuario*: Identificador único del usuario
+* *nombre*: Nombre completo
+* *correo*: Dirección de correo electrónico
+* *contraseña*: Clave de acceso cifrada
+* *rol*: Rol del usuario (cliente, técnico, administrador)
+
+_Relaciones:_
+* Un usuario puede crear múltiples tickets
+* Un usuario puede escribir múltiples comentarios
+* Un usuario puede realizar cambios registrados en el historial
+
+h3. Ticket
+
+* *id_ticket*: Identificador del ticket
+* *titulo*: Título descriptivo del problema
+* *descripcion*: Detalle del problema o solicitud
+* *fecha_creacion*: Fecha de creación
+* *estado*: Estado actual (abierto, en progreso, cerrado)
+* *prioridad*: Nivel de urgencia (alta, media, baja)
+* *id_usuario*: Usuario que crea el ticket
+* *id_categoria*: Categoría asociada al ticket
+
+_Relaciones:_
+* Cada ticket es creado por un usuario
+* Cada ticket pertenece a una categoría
+* Puede tener múltiples comentarios
+* Puede tener múltiples registros en el historial
+
+h3. Categoría
+
+* *id_categoria*: Identificador único de la categoría
+* *nombre*: Nombre de la categoría (ej. soporte técnico, hardware, software)
+
+_Relaciones:_
+* Una categoría puede agrupar múltiples tickets
+
+h3. Comentario
+
+* *id_comentario*: Identificador del comentario
+* *contenido*: Texto del comentario
+* *fecha*: Fecha del comentario
+* *id_usuario*: Usuario que comenta
+* *id_ticket*: Ticket al que pertenece el comentario
+
+_Relaciones:_
+* Cada comentario está vinculado a un ticket
+* Cada comentario es escrito por un usuario
+
+h3. Historial
+
+* *id_historial*: Identificador del cambio registrado
+* *descripcion_cambio*: Descripción del cambio realizado
+* *fecha_cambio*: Fecha del cambio
+* *id_ticket*: Ticket al que corresponde el cambio
+* *id_usuario*: Usuario que realiza el cambio
+
+_Relaciones:_
+* Cada entrada en el historial se vincula a un ticket
+* Cada entrada es realizada por un usuario
 
 h2. Diagrama Entidad-Relación
+
+El siguiente diagrama representa gráficamente las relaciones entre entidades utilizando Mermaid.js.
 
 ```mermaid
 erDiagram
