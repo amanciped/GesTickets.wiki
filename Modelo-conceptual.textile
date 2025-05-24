@@ -4,12 +4,15 @@ El modelo conceptual de *GesTickets* define las entidades y relaciones principal
 
 h3. Entidades principales
 
-|_. Entidad       |_. Atributos Clave                                        |_. Descripción                                             |_. Relaciones |
-| Usuario         | id_usuario, nombre, correo, contraseña, rol              | Representa a los usuarios del sistema, como técnicos y clientes. | - Ticket: Relacionado a través de @id_usuario@ |
-| Ticket          | id_ticket, titulo, descripcion, fecha_creacion, estado, prioridad, id_usuario, id_categoria | Representa una incidencia o solicitud de soporte. | - Usuario: Relacionado a través de @id_usuario@ <br> - Categoría: Relacionado a través de @id_categoria@ <br> - Comentario: Relacionado a través de @id_ticket@ <br> - Historial: Relacionado a través de @id_ticket@ |
-| Categoría       | id_categoria, nombre                                     | Clasifica los tipos de solicitudes o incidentes.         | - Ticket: Relacionado a través de @id_categoria@ |
-| Comentario      | id_comentario, contenido, fecha, autor, id_ticket        | Mensaje que forma parte de la comunicación entre el usuario y el técnico dentro de un ticket. | - Ticket: Relacionado a través de @id_ticket@ <br> - Usuario: Relacionado a través de @autor@ |
-| Historial       | id_historial, accion, fecha, id_ticket, realizado_por    | Registra las acciones realizadas sobre un ticket (creación, edición, cierre, etc.). | - Ticket: Relacionado a través de @id_ticket@ <br> - Usuario: Relacionado a través de @realizado_por@ |
+h2. Modelo Conceptual del Sistema GesTickets
+
+|_. Entidad      |_. Atributos Clave                                                                 |_. Descripción                                                                                         |_. Relaciones                                                                                                 |
+| *Usuario*      | id_usuario, nombre, correo, contraseña, rol                                       | Representa a cualquier usuario del sistema, ya sea cliente o técnico.                                 | - Ticket: relacionado a través de @id_usuario@<br> - Comentario: relacionado a través de @autor@<br> - Historial: relacionado a través de @realizado_por@ |
+| *Ticket*       | id_ticket, titulo, descripcion, fecha_creacion, estado, prioridad, id_usuario, id_categoria | Representa una solicitud de soporte o incidencia generada por un usuario.                            | - Usuario: relacionado a través de @id_usuario@<br> - Categoría: relacionado a través de @id_categoria@<br> - Comentario: relacionado a través de @id_ticket@<br> - Historial: relacionado a través de @id_ticket@ |
+| *Categoría*    | id_categoria, nombre                                                              | Clasifica los tickets según el tipo de incidencia o requerimiento.                                   | - Ticket: relacionado a través de @id_categoria@                                                             |
+| *Comentario*   | id_comentario, contenido, fecha, autor, id_ticket                                 | Comentario agregado por un usuario (cliente o técnico) en el contexto de un ticket.                   | - Ticket: relacionado a través de @id_ticket@<br> - Usuario: relacionado a través de @autor@                 |
+| *Historial*    | id_historial, accion, fecha, id_ticket, realizado_por                             | Registro de las acciones realizadas sobre un ticket (como creación, modificación o cierre).           | - Ticket: relacionado a través de @id_ticket@<br> - Usuario: relacionado a través de @realizado_por@         |
+
 
 h2. Diagrama Entidad-Relación
 
