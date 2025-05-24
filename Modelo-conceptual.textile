@@ -14,21 +14,12 @@ h2. Modelo Conceptual del Sistema GesTickets
 | Historial       | id_historial, accion, fecha, id_ticket, realizado_por    | Registra las acciones realizadas sobre un ticket (creación, edición, cierre, etc.). | - Ticket: Relacionado a través de @id_ticket@ <br> - Usuario: Relacionado a través de @realizado_por@ |
 
 
-
 h2. Diagrama Entidad-Relación
 
-El siguiente diagrama representa gráficamente las relaciones entre entidades utilizando Mermaid.js.
+El siguiente diagrama representa gráficamente las relaciones entre entidades
 
 ```mermaid
 erDiagram
-    USUARIO ||--o{ TICKET : crea
-    USUARIO ||--o{ COMENTARIO : escribe
-    USUARIO ||--o{ HISTORIAL : modifica
-
-    TICKET }o--|| CATEGORIA : pertenece
-    TICKET ||--o{ COMENTARIO : contiene
-    TICKET ||--o{ HISTORIAL : registra
-
     USUARIO {
         int id_usuario
         string nombre
@@ -57,15 +48,23 @@ erDiagram
         int id_comentario
         string contenido
         datetime fecha
-        int id_usuario
+        int autor
         int id_ticket
     }
 
     HISTORIAL {
         int id_historial
-        string descripcion_cambio
-        datetime fecha_cambio
+        string accion
+        datetime fecha
         int id_ticket
-        int id_usuario
+        int realizado_por
     }
-```
+
+    USUARIO ||--o{ TICKET : crea
+    USUARIO ||--o{ COMENTARIO : escribe
+    USUARIO ||--o{ HISTORIAL : realiza
+
+    CATEGORIA ||--o{ TICKET : clasifica
+
+    TICKET ||--o{ COMENTARIO : tiene
+    TICKET ||--o{ HISTORIAL : registra
