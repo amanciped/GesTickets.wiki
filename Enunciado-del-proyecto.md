@@ -20,8 +20,7 @@ GesTickets es una aplicación móvil diseñada para gestionar solicitudes de sop
 * Eliminación de solicitudes en estado abierto.
 * Asignación manual de tickets a agentes.
 * Comentarios bidireccionales entre usuario y agente.
-* Cambio de estado de los tickets (resuelto/no resuelto).
-* Consulta de tickets históricos por parte del usuario.
+* Consulta de tickets históricos por parte del usuario y del gestor
 
 ## Requisitos Clave
 
