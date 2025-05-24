@@ -10,5 +10,5 @@
 * Daily Sprint
 ** "Daily's":https://github.com/amanciped/GesTickets/wiki/Daily
 
-* Pruebas
-** "Pruebas funcionales":https://github.com/amanciped/GesTickets/wiki/Pruebas-funcionales
+* Frontend
+** "Repositorio de frontend":https://github.com/amanciped/GesTicketsapp/
