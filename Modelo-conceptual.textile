@@ -68,3 +68,4 @@ erDiagram
 
     TICKET ||--o{ COMENTARIO : tiene
     TICKET ||--o{ HISTORIAL : registra
+```
