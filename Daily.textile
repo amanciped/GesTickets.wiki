@@ -1,5 +1,34 @@
 h2. Daily Scrum
 
+
+---
+
+h3. Daily 18
+📅 Fecha: 23-05-2025 ⏰ Hora: 10:00 AM
+*Asistentes:* 
+
+- ✅ _'Alonso Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| Todas | Alonso Mancipe | Finalicé integración del frontend con todos los endpoints. | Pruebas completas de UI y experiencia de usuario. | Apoyar documentación técnica final. |
+| Todas | David Madiedo | Verifiqué consistencia y seguridad en flujos completos. | Validaciones de backend integradas al frontend. | Redactar manual técnico y actualizar documentación del proyecto. |
+
+---
+
+h3. Daily 17
+📅 Fecha: 20-05-2025 ⏰ Hora: 10:00 AM
+*Asistentes:* 
+
+- ✅ _'Alonso Mancipe - Desarrollador'_
+- ✅ _'David Madiedo - Desarrollador'_
+
+|_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
+| HU009 | Alonso Mancipe | Ajusté validaciones finales y estados de resolución. | Ejecutar pruebas completas con datos reales. | Verificar consistencia en cambios de estado. |
+| HU010 | David Madiedo | Integré filtros avanzados y control de acceso. | Validación completa del módulo histórico. | Documentar HU010 y preparar reporte de funcionalidad. |
+
+---
+
 h3. Daily 16
 📅 Fecha: 16-05-2025 ⏰ Hora: 10:00 AM
 *Asistentes:* 
@@ -8,9 +37,8 @@ h3. Daily 16
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU005–HU010 | Ambos | Finalizado el desarrollo del frontend de todas las historias. | Iniciamos la integración de frontend con backend. | Conectar formularios de login y registro con APIs reales. |
-| HU005 | Alonso Mancipe | Conecté formulario de login al servicio de autenticación. | Validar flujos de error desde backend. | Ajustar mensajes según respuestas del servidor. |
-| HU006 | David Madiedo | Integré el registro con servicio de creación de usuario. | Probar con distintos perfiles. | Aplicar manejo de errores centralizado. |
+| HU009 | Alonso Mancipe | Integré cambios de estado desde el frontend. | Pruebas con distintos tipos de solicitudes. | Ajustar lógica de respuesta y retroalimentación. |
+| HU010 | David Madiedo | Finalicé vista de consulta histórica de tickets. | Validar filtros por fecha y categoría. | Preparar vista para despliegue tras integración final. |
 
 ---
 
@@ -22,10 +50,8 @@ h3. Daily 15
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU008 | David Madiedo | Completé el componente de comentarios con estilos y validaciones. | Historia cerrada. | Probar funcionalidad con datos simulados. |
-| HU009 | Alonso Mancipe | Maqueté vista para marcar ticket como resuelto. | Añadir botón de acción con alertas de confirmación. | Documentar y cerrar historia. |
-| HU010 | David Madiedo | Diseñé interfaz para visualizar historial de tickets cerrados. | Implementar paginación y filtros básicos. | Finalizar vista y probar con datos de ejemplo. |
-| HU009 / HU010 | Ambos | Revisión cruzada y pruebas de interfaz. | Historias cerradas. | Preparar entorno para integración con backend. |
+| HU007 | Alonso Mancipe | Desarrollé interfaz para asignación de tickets. | Probar interacciones y lógica de asignación visual. | Conectar vista con lógica de backend para asignación. |
+| HU008 | David Madiedo | Terminé vista de comentarios sobre tickets. | Implementar validación de entrada y roles. | Vincular comentarios con controlador en backend. |
 
 ---
 
@@ -37,10 +63,8 @@ h3. Daily 14
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU005 | Alonso Mancipe | Finalicé interfaz de login con validaciones y feedback visual. | Historia cerrada. | Apoyar en pruebas de flujo completo. |
-| HU006 | David Madiedo | Terminada lógica de validación de registro y mensajes de error. | Historia cerrada. | Revisar integraciones cruzadas con login. |
-| HU007 | Alonso Mancipe | Completé vista de asignación de tickets. | Historia cerrada. | Iniciar HU008 – componente de comentarios. |
-| HU008 | David Madiedo | Comencé diseño de interfaz para comentarios por ticket. | Crear input dinámico y mostrar historial. | Validar visualización por tipo de usuario. |
+| HU005 | Alonso Mancipe | Finalicé diseño del login y flujos de autenticación. | Validar control de sesiones y errores de acceso. | Integrar respuestas del backend y pruebas de flujo completo. |
+| HU006 | David Madiedo | Completé pantalla de registro y validaciones de entrada. | Probar almacenamiento seguro y respuestas del backend. | Realizar conexión directa con servicio de registro. |
 
 ---
 
@@ -52,9 +76,8 @@ h3. Daily 13
 - ✅ _'David Madiedo - Desarrollador'_
 
 |_. HU |_. Desarrollador |_. ¿Qué hice? |_. ¿Qué hago? |_. ¿Qué voy a hacer? |
-| HU005 | Alonso Mancipe | Inicié maquetación del formulario de login. | Implementar lógica de validación en frontend. | Probar flujos de acceso con estados de error. |
-| HU006 | David Madiedo | Inicié diseño del formulario de registro. | Programar validaciones en campos requeridos. | Probar flujo de registro e integración con mock API. |
-| HU007 | Alonso Mancipe | Maqueté vista para asignación de tickets. | Definir estructura de interacción para selección de agentes. | Desarrollar funcionalidades en componente. |
+| HU003 | Alonso Mancipe | Inicié el desarrollo del frontend para modificación de tickets. | Crear formularios interactivos y pruebas de validación. | Finalizar la vista y conectar con servicio de actualización. |
+| HU004 | David Madiedo | Inicié el diseño del frontend para eliminación de tickets. | Implementar confirmación visual y manejo de errores. | Enlazar funcionalidad con endpoint de eliminación. |
 
 ---
 
