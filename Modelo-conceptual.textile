@@ -5,7 +5,7 @@ Este modelo conceptual representa las entidades principales del sistema GesTicke
 h2. Tabla resumen del modelo conceptual
 
 |_. Concepto |_. Descripción |_. Observaciones |
-| Usuario | Entidad que representa a un actor del sistema. Posee credenciales de acceso y un rol definido. | Puede ser ADMINISTRADOR, AGENTE o CLIENTE. Tiene relación con tickets y comentarios. |
+| Usuario | Entidad que representa a un actor del sistema. Posee credenciales de acceso y un rol definido. | Puede ser AGENTE o CLIENTE. Tiene relación con tickets y comentarios. |
 | Ticket | Solicitud registrada por un usuario para reportar un incidente o requerimiento. | Puede tener distintos estados y prioridades. Se relaciona con un usuario, categoría y comentarios. |
 | Categoría | Clasificación temática para organizar los tickets (Ej. software, hardware, red). | Cada ticket debe tener una categoría asociada. |
 | Comentario | Registro textual que documenta interacciones o avances en un ticket. | Puede ser realizado por cualquier usuario. Relación bidireccional con tickets. |
